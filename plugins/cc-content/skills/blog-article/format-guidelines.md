@@ -374,6 +374,9 @@ Every draft must pass these gates before it is presented to the owner.
 - [ ] If SEO is a stated goal: a 40–60-word direct answer to the main query appears
       near the top of the post (paragraph-snippet candidate)
 - [ ] Meta description (~150–160 chars) is drafted as part of the deliverable
+- [ ] When a keyword target applies: the primary keyword appears within the first 100 words
+- [ ] When a keyword target applies: the meta description and at least one fitting image's alt text contain the primary keyword
+- [ ] When a keyword target applies: the output reports the keyword target's source and where the keyword was placed (`../_shared/keyword-targets.md` → Reporting)
 - [ ] If a brand-specific blog-rules document was loaded from context: every mandatory
       rule in that document is satisfied (e.g., mandatory sections, author-bio block,
       disclosure footers, internal-link counts)
