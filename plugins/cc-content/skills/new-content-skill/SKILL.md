@@ -134,6 +134,7 @@ cp -n "${CLAUDE_SKILL_DIR}/../_shared/storytelling-frameworks.md" ".claude/skill
 cp -n "${CLAUDE_SKILL_DIR}/../_shared/persuasion-principles.md" ".claude/skills/_shared/" 2>/dev/null
 cp -n "${CLAUDE_SKILL_DIR}/../_shared/readability-patterns.md" ".claude/skills/_shared/" 2>/dev/null
 cp -n "${CLAUDE_SKILL_DIR}/../_shared/ai-tells.md" ".claude/skills/_shared/" 2>/dev/null
+cp -n "${CLAUDE_SKILL_DIR}/../_shared/keyword-targets.md" ".claude/skills/_shared/" 2>/dev/null
 cp -n "${CLAUDE_SKILL_DIR}/../_shared/learnings-protocol.md" ".claude/skills/_shared/" 2>/dev/null
 ```
 
@@ -304,6 +305,7 @@ Required @-imports at the top of the body (after frontmatter) — paths differ b
 @.claude/skills/_shared/persuasion-principles.md **Read when:** selecting persuasion principles
 @.claude/skills/_shared/readability-patterns.md **Read when:** running the readability pass in Step 7
 @.claude/skills/_shared/ai-tells.md **Read when:** running the AI-tell check in the readability pass
+@.claude/skills/_shared/keyword-targets.md **Read when:** choosing and placing the target keyword (only for formats that produce a web page)
 ```
 
 **Plugin-dev mode** (relative paths, same pattern as `linkedin-post`):
@@ -314,7 +316,10 @@ Required @-imports at the top of the body (after frontmatter) — paths differ b
 @../_shared/persuasion-principles.md **Read when:** selecting persuasion principles
 @../_shared/readability-patterns.md **Read when:** running the readability pass in Step 7
 @../_shared/ai-tells.md **Read when:** running the AI-tell check in the readability pass
+@../_shared/keyword-targets.md **Read when:** choosing and placing the target keyword (only for formats that produce a web page)
 ```
+
+Include the `keyword-targets.md` line only when the new format produces a web page (e.g. a service page, product page or event page); leave it out for emails, social posts and other non-web formats.
 
 Required skill steps — Read `skeleton-steps.md` (in this skill's folder) now and write every step it lists (Step 0 through Step 8) into the generated `SKILL.md` as a level-2 heading with full prose instructions, applying its end-user / plugin-dev mode rules.
 
@@ -343,6 +348,7 @@ Shared reference files (copied to project if not already present):
   .claude/skills/_shared/persuasion-principles.md
   .claude/skills/_shared/readability-patterns.md
   .claude/skills/_shared/ai-tells.md
+  .claude/skills/_shared/keyword-targets.md
   .claude/skills/_shared/learnings-protocol.md
 ```
 
