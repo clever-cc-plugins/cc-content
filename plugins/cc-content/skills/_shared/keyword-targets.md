@@ -22,7 +22,7 @@ These rules are restated here because cc-content works standalone and can't rely
 ## Choosing the row
 
 1. **URL named.** If the user names the page's URL or path, use the row whose `url` matches, in the output's market.
-2. **Topic match.** Otherwise, match the topic semantically (synonyms, word order, compounds such as "Edelstahl lasern" vs. "Lasermarkierung Edelstahl") against `primary_keyword` and `title_h1` in the narrow slice. Propose the best one or two matches, each with URL, primary keyword, status and decision, and ask once which applies.
+2. **Topic match.** Otherwise, match the topic semantically (synonyms, word order, compounds such as "Edelstahl lasern" vs. "Lasermarkierung Edelstahl") against `primary_keyword` and `title_h1` in the narrow slice. Propose the best one or two matches, each with URL, primary keyword, status and decision, and ask once which applies. A row for an existing page of a different kind (e.g. a service page when writing a new blog article) isn't the article's own row: present it as a possible competitor, which the Precedence and collision check then handles.
 3. **No match.** If the user says none of them fits, or nothing plausible matches: `blog-article` tries the Cluster fallback; otherwise the skill continues as it does without a map.
 
 ## Special rows
