@@ -28,6 +28,8 @@ and map the loaded files to the skill's content needs:
 | Output language         | Default language, locale, or region                              |
 | Format-specific rules   | Rules governing this particular output format                    |
 
+For formats that produce a web page, add this need row too: `| Keyword targets | Keyword map (primary keyword per URL/page, title/H1) |`. Absent: note silently, never ask.
+
 Where multiple files plausibly cover the same need, pick the one whose Summary best fits the
 task at hand and note the choice.
 
@@ -61,6 +63,8 @@ This is the content-production-specific step. Instruct the skill to:
 **Step 4 — Ask for the content topic (if not provided)**
 Ask: "What should this [FORMAT] be about?" and wait.
 
+For formats that produce a web page: if a keyword target was loaded in Step 1, apply `keyword-targets.md` → Choosing the row, Special rows, and Precedence and collision check once the topic is known.
+
 **Step 5 — Select storytelling framework**
 Read `storytelling-frameworks.md` and follow its selection process. Apply the chosen
 framework as the structural spine.
@@ -77,7 +81,7 @@ draft as its own step, including its AI-tell check against `ai-tells.md`, fixing
 the quality checklist in `format-guidelines.md`. For every unmet gate, revise the
 draft and re-check — do not present until every gate passes or the failure genuinely
 cannot be fixed (e.g. missing context), in which case surface it in the output rather than
-hiding it.
+hiding it. For formats that produce a web page, when a keyword target applies, follow `keyword-targets.md` → Placement and Reporting (title tag, H1, first 100 words, meta description, alt text; source and placements reported at the end).
 
 **End-user mode:** include a `[TODO: ...]` placeholder for any format-specific mandatory
 elements — for example, word count requirements, mandatory section headers, or SEO
