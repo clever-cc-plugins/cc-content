@@ -411,3 +411,5 @@ Before presenting output, verify:
       coinages, long subject–verb gaps, dropped signpost words, noun stacks, ad-hoc
       noun-verbs, or objects acting like people
 - [ ] CTA is singular and matches the stated goal
+- [ ] When a keyword target applies or SEO is a stated goal: the SEO block has a title tag (≤ 60 characters where possible), a meta description (~150–160 characters), one H1, the primary keyword within the first 100 words, and alt-text suggestions
+- [ ] When a keyword target applies: a conflict between message match and the keyword is resolved in favor of the message-matched headline, with the keyword in the subheadline and title tag, and the output reports the keyword target's source and placements

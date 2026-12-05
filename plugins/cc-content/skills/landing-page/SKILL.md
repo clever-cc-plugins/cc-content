@@ -58,6 +58,7 @@ work out what it covers, and map the loaded files to the skill's content needs:
 | Target audience         | Reader personas, goals, challenges, job titles                                                                          |
 | Output language         | Default language, locale, or region                                                                                     |
 | Format-specific rules   | Rules governing landing pages specifically (e.g. legal disclaimers, domain/hosting constraints, approved form-provider) |
+| Keyword targets         | Keyword map (primary keyword per URL/page, title/H1); no cluster fallback for landing pages                             |
 
 Where multiple files plausibly cover the same need, pick the one whose Summary best
 fits the task at hand and note the choice.
@@ -67,7 +68,7 @@ never "no `writing-style` row". Gate on two needs only: if no loaded file plausi
 covers **brand voice**, or none covers **organization background**, ask once whether
 this is intentional or whether the user should pause and run `/content-onboarding`.
 Same pause / DEGRADED OUTPUT pattern as all output-format skills. For absent audience,
-language, or format-specific rules: note silently and continue — never ask.
+language, format-specific rules, or keyword targets: note silently and continue — never ask.
 
 See `../_shared/context-categories.md` for the full guide to common context patterns
 and the authoring rules this step follows.
@@ -112,6 +113,8 @@ ls brief.md 2>/dev/null && echo "found" || echo "missing"
 Ask: "What should this landing page be about? What's the offer — a gated asset, a
 webinar, a demo, or a direct purchase?" and wait.
 
+If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, and Precedence and collision check once the topic is known (no cluster fallback for landing pages).
+
 ## Step 5: Select storytelling framework
 
 Read `../_shared/storytelling-frameworks.md` and follow its selection process. Apply
@@ -148,6 +151,7 @@ section, social proof, closing CTA), and include:
   If Step 1 found no format-specific rules context and the confirmed audience is
   EU/German (see Privacy, Consent, and Compliance in `format-guidelines.md`), ask
   the owner once for the required consent wording rather than inventing it.
+- An **SEO block**, when a keyword target applies or the owner states SEO as a goal: title tag, meta description, H1 (the page headline), the primary keyword within the first 100 words, and alt-text suggestions, following `../_shared/keyword-targets.md` → Placement and Reporting. Message match with the ad or email that drives the click wins for the visible headline: if it conflicts with the keyword, keep the message-matched headline, put the keyword in the subheadline and the title tag, and say so in the closing summary. Without a keyword target and without an SEO goal (e.g. a paid-traffic-only page), the deliverable is unchanged: no SEO block. If the owner states SEO as a goal but no target keyword came from a map row, a brief or the owner, ask once for the target keyword; without one, leave the keyword lines out of the SEO block (title tag, meta description and H1 are still drafted) and say so, never inventing a keyword.
 
 Before the checklist, run the **readability pass** from
 `../_shared/readability-patterns.md` on the finished draft as its own step: scan
@@ -165,7 +169,7 @@ covers it and the owner hasn't stated it — mark it inline with `[TODO: ...]` i
 generated page rather than guessing, and call it out in the closing summary.
 
 Present the output in a clearly delimited block showing the content and its word
-count, organized by section (Header / Hero / Value / Social proof / CTA).
+count, organized by section (Header / Hero / Value / Social proof / CTA / SEO block when present).
 
 If output is degraded (a required context need is uncovered), prepend:
 `⚠ DEGRADED OUTPUT — generated without: <list of missing needs>`
