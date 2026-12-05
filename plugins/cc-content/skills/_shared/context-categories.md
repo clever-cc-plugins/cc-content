@@ -115,6 +115,16 @@ format", "LinkedIn post policy".
 
 ---
 
+### Keyword map / keyword targets
+
+**What it typically covers:** One primary keyword per URL and market, secondary keywords, a title/H1 suggestion, page status and redirects, often with intent and conversion goal. The registered Markdown file explains the decisions and points to a CSV with the rows. Web-page skills search the CSV for the page's row (see `keyword-targets.md` in this folder) instead of reading it whole.
+
+**Signals in summaries:** "Keyword map", "primary keyword per URL", "keyword per page", "title/H1", "redirects", "cannibalization".
+
+**Typical file names in target projects:** `seo-keyword-map.md` + `seo-keyword-map.csv` (written by cc-concept's `keyword-map`), `keyword-mapping.md`.
+
+---
+
 ### Reference materials
 
 **What it typically covers:** Books, research, or external sources that inform the content
