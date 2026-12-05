@@ -84,24 +84,20 @@ to register a file immediately, without waiting for session wrap.
 
 ## Step 1c: Check shared reference files for updates
 
-`new-content-skill` (end-user mode) copies four shared reference files into
-project-local custom skills: `.claude/skills/_shared/storytelling-frameworks.md`,
-`.claude/skills/_shared/persuasion-principles.md`,
-`.claude/skills/_shared/readability-patterns.md` and
-`.claude/skills/_shared/learnings-protocol.md`. That copy happens once,
+`new-content-skill` (end-user mode) copies six shared reference files into project-local custom skills: `.claude/skills/_shared/storytelling-frameworks.md`, `.claude/skills/_shared/persuasion-principles.md`, `.claude/skills/_shared/readability-patterns.md`, `.claude/skills/_shared/ai-tells.md`, `.claude/skills/_shared/keyword-targets.md` and `.claude/skills/_shared/learnings-protocol.md`. That copy happens once,
 at creation time — plugin updates to these files never reach a project
 automatically. This step closes that gap.
 
 Check which of these files exist in the project:
 
 ```bash
-ls .claude/skills/_shared/storytelling-frameworks.md .claude/skills/_shared/persuasion-principles.md .claude/skills/_shared/readability-patterns.md .claude/skills/_shared/learnings-protocol.md 2>/dev/null
+ls .claude/skills/_shared/storytelling-frameworks.md .claude/skills/_shared/persuasion-principles.md .claude/skills/_shared/readability-patterns.md .claude/skills/_shared/ai-tells.md .claude/skills/_shared/keyword-targets.md .claude/skills/_shared/learnings-protocol.md 2>/dev/null
 ```
 
 If **none exists**: skip this step silently — the project has no project-local
 custom skill using these files.
 
-For each file that **does** exist (a missing file is never compared), compare it against this plugin's own bundled copy at `${CLAUDE_SKILL_DIR}/../_shared/<file>.md` (relative to this skill's own directory — same plugin, so this path always resolves regardless of install location). `learnings-protocol.md` is compared by content, as described at the end of this step. The other three files (`storytelling-frameworks.md`, `persuasion-principles.md` and `readability-patterns.md`) are compared by date:
+For each file that **does** exist (a missing file is never compared), compare it against this plugin's own bundled copy at `${CLAUDE_SKILL_DIR}/../_shared/<file>.md` (relative to this skill's own directory — same plugin, so this path always resolves regardless of install location). `learnings-protocol.md` is compared by content, as described at the end of this step. The other five files (`storytelling-frameworks.md`, `persuasion-principles.md`, `readability-patterns.md`, `ai-tells.md` and `keyword-targets.md`) are compared by date:
 
 1. Read the `_Last updated: YYYY-MM-DD_` line (line 3) from both the project's
    copy and the plugin's bundled copy. If the project's copy has no such line,
