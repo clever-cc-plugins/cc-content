@@ -2,7 +2,7 @@
 
 This repository distributes the `cc-content` Claude Code plugin — a suite of content creation skills for marketing and personal-branding projects.
 
-<!-- cc-config: last-optimize-run: 2026-11-22 a03d5eff7a54a9c04e8c56a8a7951eccd607bfd9 -->
+<!-- cc-config: last-optimize-run: 2026-12-05 ac94dbe23293a66096d3d12d3127a3d79852fb8e -->
 
 ## Key Config Files
 
