@@ -155,9 +155,7 @@ materially shape the draft:
 - **Content type** (drives length range from the format-guidelines length
   table): definitional · how-to · listicle · comparison · pillar / ultimate
   guide · POV / thought leadership · news / trend · newsletter version.
-- **SEO target keyword and search intent**, if SEO is a goal. If a keyword target was loaded in Step 1, first apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, Precedence and collision check, and Cluster fallback. A confirmed target fills both inputs (intent from the row's `intent` or the cluster) and makes SEO a goal; don't ask for them again. Only when nothing applies, ask as below. Without these,
-  do not invent a target keyword — flag SEO as "not applied" in the final
-  output instead.
+- **SEO target keyword and search intent.** If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, Precedence and collision check, and Cluster fallback, whether or not SEO was named as a goal. A confirmed target fills both inputs (intent from the row's `intent` or the cluster; if that says `not checked` or is missing, infer the intent and confirm it) and makes SEO a goal; don't ask for them again. Otherwise, if SEO is a goal, ask for the target keyword and search intent. Without them, do not invent a target keyword — flag SEO as "not applied" in the final output instead.
 - **Required mandatory elements** specific to this project — for example:
   - A specific word count constraint that overrides the working range
   - Mandatory section headers (e.g., "TL;DR", "Key Takeaways", "FAQ")
