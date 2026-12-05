@@ -8,7 +8,7 @@ Shared reference for content skills that write web pages (`blog-article`, `landi
 
 ## Finding the map
 
-A context row whose Summary describes a keyword map (primary keyword per URL or page, title/H1, redirects) covers the **Keyword targets** need. Read the registered Markdown file; it names the CSV that holds the rows.
+A context row whose Summary describes a keyword map (primary keyword per URL or page, title/H1, redirects) covers the **Keyword targets** need. Read the registered Markdown file; it, or the context row's Summary, names the CSV that holds the rows. If neither does, look for a CSV with the same base name next to it, and ask if there is none.
 
 For `blog-article` only, a context row whose Summary describes keyword-validated topic clusters (for example `seo-research.md`) is the fallback source (see Cluster fallback).
 
@@ -33,12 +33,14 @@ These rules are restated here because cc-content works standalone and can't rely
 - **`primary_keyword` = `none`:** the page isn't meant to rank; apply no SEO for it and say so once.
 - **`status` = `redirect` or `removed`:** don't write for this URL. Name the `redirect_to` target if there is one, and ask which page is meant.
 - **`intent_verdict` = `ambiguous` or `mismatch`:** before drafting, warn and quote the row's `note`; continue only after the user confirms the keyword.
+- **`intent_verdict` = `unverified`:** use the row; mention once that the intent wasn't checked against live search results.
+- **`intent` = `not checked` or missing:** infer the intent and confirm it with the user before drafting.
 - **Market doesn't match the output language:** ask which applies before drafting.
 
 ## Precedence and collision check
 
 - **Precedence.** A keyword the user or a campaign brief names explicitly beats the map row.
-- **Collision check.** Whenever a map exists and the target keyword didn't come from the page's own row (a keyword the user or a brief named, or one from the Cluster fallback), compare it with the map's primary keywords in the same market, normalized for case, singular/plural and hyphen/space/compound variants. On a match, name the competing URL and its primary keyword, and ask before drafting: two pages targeting the same keyword compete with each other in search. Suggest running `/cc-concept:keyword-map` (if installed) so the new page gets its own row.
+- **Collision check.** Whenever a map exists and the target keyword didn't come from the page's own row (a keyword the user or a brief named, or one from the Cluster fallback), compare it with the map's primary keywords in the same market, normalized for case, singular/plural and hyphen/space/compound variants. On a match, name the competing URL and its primary keyword, and ask before drafting: two pages targeting the same keyword compete with each other in search. Suggest running `/cc-concept:keyword-map` (if installed) so the new page gets its own row. For this comparison, leave out rows with `status` = `redirect` or `removed` and rows with `primary_keyword` = `none`: those pages don't compete in search.
 
 ## Cluster fallback
 
