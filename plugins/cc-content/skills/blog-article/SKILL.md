@@ -249,6 +249,7 @@ Present the output in a clearly delimited block:
 ─────────────────────────────────────────────
 Blog article draft
 ─────────────────────────────────────────────
+Title tag: <≤ 60 chars where possible>
 Title: <H1>
 Meta description: <150–160 chars>
 
@@ -260,6 +261,8 @@ Reading time: ~<N> min
 Configuration applied: <audience> · <goal> · <stage> · <expertise>
 Framework: <framework name>
 Persuasion principles: <list>
+Keyword target: <keyword> — <source>   (or: SEO: not applied)
+Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 ─────────────────────────────────────────────
 ```
 

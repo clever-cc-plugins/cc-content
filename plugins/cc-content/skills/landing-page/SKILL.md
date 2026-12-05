@@ -85,7 +85,7 @@ ls brief.md 2>/dev/null && echo "found" || echo "missing"
 ```
 
 - **Found** (either via argument or `brief.md`): read the file and note its key
-  messages, goals, and constraints. Confirm: "✓ Campaign briefing loaded from
+  messages, goals, constraints, and target keyword (if any). Confirm: "✓ Campaign briefing loaded from
   `<path>`."
 - **Missing**: note "No campaign briefing found — generating from company context
   only." and continue.
