@@ -169,6 +169,8 @@ from Step 1 — if so, do not re-ask, just confirm them in working notes.
 
 Wait for the answers, then proceed.
 
+**Optional SERP brief.** Once a target keyword and its intent are confirmed, ask once: "Check the current top results first?" On yes, run `../_shared/serp-comparison.md` for the keyword and the output's market, and show its coverage summary. Use it in Step 7: the outline covers the "covered by all" list where it fits the audience, the recommended angle shapes the thesis, and no wording or structure is copied from results. If the comparison shows that most results serve a different intent, say so before drafting and ask how to proceed. On no, or without a confirmed keyword, skip this and continue as before.
+
 ## Step 5: Select a storytelling framework
 
 Read `../_shared/storytelling-frameworks.md` and follow the selection process
@@ -263,6 +265,7 @@ Framework: <framework name>
 Persuasion principles: <list>
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
+SERP comparison: <source, retrieval date>   (only when the brief step ran)
 ─────────────────────────────────────────────
 ```
 

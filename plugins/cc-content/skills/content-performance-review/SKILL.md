@@ -89,6 +89,8 @@ Name the structural/tonal elements correlated with **stronger** results — e.g.
 two top-performing posts both used PAS with a Loss-Aversion opener." Name the
 elements correlated with **weaker** results the same way.
 
+**Check the review window first.** Every channel has a time to signal. For pieces whose results depend on search (blog articles, landing pages, measured by organic clicks, impressions or rankings), drop the last 3 days of data, because Search Console data for them is still incomplete. If less than 28 days of data after publishing or the last change remain, say the evidence is too early and give the date from which the piece can be judged. For other channels, if the data window is shorter than the channel's usual time to signal (for example, an email measured an hour after sending), say so in the Confidence line.
+
 **Do not fabricate a pattern from a single data point.** If there isn't enough
 evidence to generalize (e.g. only one piece with no comparison, or metrics too close
 to distinguish), say so explicitly rather than naming a pattern anyway.
