@@ -2,7 +2,7 @@
 name: content-refresh
 description: >
   Use this skill to update an existing blog article or landing page so it stays accurate and competitive in search: it compares the page with what currently ranks for its keyword, finds what's outdated, missing or no longer accurate, rewrites only those sections, and lists every change with its reason. Invoke when the user says "refresh this article", "update this page", "this post lost rankings", "bring this blog post up to date", "what's missing on this page compared to the top results", or hands over a URL from an SEO opportunities list. Takes a URL, pasted text or a file. Do NOT use it to write a new page (blog-article, landing-page), to polish style only (humanize), or for formats other than blog articles and landing pages (long-tail-copy).
-allowed-tools: Read, Write, Edit, Bash, WebFetch
+allowed-tools: Read, Write, Edit, Bash, WebFetch, WebSearch
 argument-hint: "[URL, file path, or pasted page text]"
 ---
 

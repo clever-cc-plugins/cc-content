@@ -6,7 +6,7 @@ description: >
   post", "create a blog article", "generate a blog post", "write a how-to
   article", "draft a thought leadership piece", "write a pillar page", or
   similar requests for long-form web content.
-allowed-tools: Read, Write, Edit, Bash
+allowed-tools: Read, Write, Edit, Bash, WebFetch, WebSearch
 argument-hint: "[optional: path to campaign briefing file]"
 ---
 

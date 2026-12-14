@@ -25,7 +25,7 @@ This repository distributes the `cc-content` Claude Code plugin — a suite of c
 | `plugins/cc-content/skills/content-ideation/SKILL.md`           | Skill: Generate strategic content angles from an inspiration input                            |
 | `plugins/cc-content/skills/content-onboarding/SKILL.md`         | Skill: Register and create context files; guide project setup                                 |
 | `plugins/cc-content/skills/content-performance-review/SKILL.md` | Skill: Analyze content performance data and generate iteration variants                       |
-| `plugins/cc-content/skills/content-refresh/SKILL.md`            | TODO: add description                                                                         |
+| `plugins/cc-content/skills/content-refresh/SKILL.md`            | Skill: Refresh existing blog articles and landing pages against the current top results       |
 | `plugins/cc-content/skills/facebook-post/SKILL.md`              | Skill: Draft Facebook posts                                                                   |
 | `plugins/cc-content/skills/gated-long-form-content/SKILL.md`    | Skill: Draft gated long-form lead-generation content (whitepapers, guides, ebooks)            |
 | `plugins/cc-content/skills/humanize/SKILL.md`                   | Skill: Remove AI tells from a draft and rewrite it to sound human, on-brand-voice             |
