@@ -48,7 +48,11 @@ If several `## Context files` tables exist, rows from more specific CLAUDE.md fi
 
 Take the page from the argument or the conversation: a URL (fetch it with WebFetch and keep the main content only, with its headings, title tag and meta description where the page source shows them), a file, or pasted text. If nothing is given, ask: "Which page should I refresh? A URL, a file, or the pasted text all work."
 
+If the input isn't a URL, ask once for the page's live URL, or at least its domain; "not published" or "don't know" are valid answers. The URL picks the keyword map row in Step 3, and the domain lets the comparison in Step 4 recognize the page itself and the site's other pages among the results. Without either, say that results from the own site can't be excluded.
+
 Identify the **page type** from the content (blog article or landing page) and confirm it in one line. For any other type (a service page, a product description, a newsletter), say this skill covers blog articles and landing pages and offer `/long-tail-copy` instead.
+
+For a landing page, also infer its goal, funnel stage and content type (e.g. a short registration page or a long direct-sales page) from the content, and confirm them in the same line: they set the length range and the rules from `../landing-page/format-guidelines.md` the audit checks against. For a blog article, infer the content type the same way for `../blog-article/format-guidelines.md`.
 
 Note the page's **last-updated date** if it shows one, and its sections at H2 level (H3 for long sections). These sections are the units of the audit.
 
@@ -56,7 +60,7 @@ Note the page's **last-updated date** if it shows one, and its sections at H2 le
 
 If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row (with the page's URL as the named URL), Special rows, and Precedence and collision check. Special rows apply here as written: a `redirect` or `removed` row means this URL shouldn't be refreshed (name the target and ask which page is meant); a `none` row means no SEO changes, and the refresh covers accuracy only.
 
-If no map row applies, ask once for the target keyword, offering the page's H1 topic as a suggestion. Without a keyword, run the refresh on accuracy only, skip Step 4, and say so.
+If no map row applies, ask once for the target keyword, offering the page's H1 topic as a suggestion. Without a keyword, or for a `none` row, run the refresh on accuracy only: skip Step 4, allow only `keep`, `update` and `cut` in Step 5, leave the title tag, H1 and meta description as they are, and say so.
 
 If an **SEO opportunities** list is registered (for example the one cc-concept's `seo-opportunities` skill writes), read its row(s) for this URL: position, clicks, impressions, the finding type and any title/meta suggestion. They inform Steps 5 and 7.
 
@@ -74,11 +78,11 @@ Give every section exactly one verdict, with a one-line reason and its source (r
 
 - `keep` — still accurate and complete for this keyword and audience.
 - `update` — outdated facts, figures, versions, prices, screenshots described in text, broken or old references.
-- `expand` — missing a subtopic that all or most results cover, or that the recommended angle needs.
+- `expand` — missing a subtopic that all results cover (or some where it fits the audience and goal), or that the recommended angle needs. Expansions stay within the length range of the page's content type and funnel stage from Step 2: a short landing page is not measured against long guides.
 - `cut` — only for content that is wrong and can't be corrected, or that duplicates another section. Never for length.
 - `new section` — a subtopic the page lacks entirely; name where it goes.
 
-Also check: the title tag, H1 and meta description (only change them for a reason, see Step 6), internal links to pages that no longer exist, and the call to action against the page's goal.
+Also check: the title tag, H1 and meta description (only change them for a reason, see Step 6), internal links to pages that no longer exist, and the call to action against the page's goal. If the CTA changes, it changes in every instance of the CTA on the page: each section holding one becomes `update` (CTA only), so the page never shows two competing CTAs. For a landing page, audit the form and consent wording against the privacy and consent rules in `../landing-page/format-guidelines.md`: flag each problem in the audit (e.g. a pre-ticked or bundled marketing consent) and ask the owner for the legal wording; never write consent text yourself.
 
 Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why, and stop: no rewrite and no date change.
 
@@ -89,7 +93,7 @@ Rewrite only the sections marked `update`, `expand` or `new section`, and remove
 - Follow the format guidelines of the page type: `../blog-article/format-guidelines.md` or `../landing-page/format-guidelines.md`, plus any format-specific rules from context.
 - Write in the brand voice from Step 1, in the page's language.
 - Use the comparison for what to cover, never for wording: don't copy text, structure or unique claims from results.
-- A fact that needs a current figure or date the context doesn't hold is written as `[check: what to verify]`, never invented.
+- A fact that needs a current figure or date the context doesn't hold is written as `[check: what to verify]`, never invented. A figure seen in a result is used only when that result names its primary source (a study, an official statistic); then cite the primary source in the page text. A result's own data (its survey, its customer numbers) is never used.
 - Run the readability pass from `../_shared/readability-patterns.md` on the rewritten parts only.
 - **Title tag, H1 and meta description:** change them only when the audit gives a reason (an outdated year, a mismatch with the searchers' intent, a CTR gap from the opportunities list). Keep the primary keyword per `../_shared/keyword-targets.md` → Placement. An approved title/meta suggestion from the opportunities list is used as is.
 - **Dates:** the publish date never changes. Suggest changing a shown "last updated" date only when at least one section was `update`, `expand` or `new section`; never for wording changes alone.
@@ -100,8 +104,8 @@ Check before showing:
 
 - No `keep` section was reworded.
 - Every change has a reason and a source in the change table.
-- No claim lacks support from the page, the loaded context or a cited result.
-- When a keyword target applies, the primary keyword is in the title tag and the H1.
+- No claim lacks support from the page, the loaded context or a primary source cited in the page text.
+- When a keyword target applies, the primary keyword is in the title tag and the H1. Landing pages follow `landing-page`'s message-match rule: when the H1 matches an ad, the keyword may sit in the subheadline and the title tag instead, and an ad-matched H1 is not rewritten for the keyword.
 - No date was changed without a substance change.
 - No wording was copied from a result.
 

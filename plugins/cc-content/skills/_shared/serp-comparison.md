@@ -46,5 +46,5 @@ Header of the summary: keyword, market, source (tool, web search, or pasted), re
 ## Rules
 
 - **Never copy** wording, structure or unique claims from a result. Use results to see what readers expect, then write in the brand voice from the organization's own knowledge.
-- **No invented facts.** A figure seen in a result is only used with that result as its source, and only if the calling skill's output cites it.
+- **No invented facts, no borrowed data.** A figure seen in a result is used only when that result names its primary source (a study, an official statistic), and the page then cites that primary source in its text. A result's own data (its survey, its customer numbers) is one of its unique claims and is never used. Otherwise the calling skill marks the fact for checking.
 - **Intent first.** If most results serve a different intent than the page (e.g. product pages for a keyword the page answers with a guide), say so before anything else: the keyword or the page type may be the problem, not the content.
