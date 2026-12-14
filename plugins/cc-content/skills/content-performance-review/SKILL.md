@@ -93,6 +93,8 @@ elements correlated with **weaker** results the same way.
 evidence to generalize (e.g. only one piece with no comparison, or metrics too close
 to distinguish), say so explicitly rather than naming a pattern anyway.
 
+**Don't read a pattern off a total alone.** If the owner gives summed or averaged numbers for a group of pieces, check which pieces drive them before naming a pattern: one outlier post can make a whole format look strong. Name the outlier, then look for the pattern in the rest.
+
 ## Step 4: Generate iteration variants
 
 Produce **2–3 short concept-level variants** (not full drafts) for the next piece.
