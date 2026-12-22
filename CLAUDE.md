@@ -16,6 +16,7 @@ This repository distributes the `cc-content` Claude Code plugin — a suite of c
 | `.github/workflows/claude-code-review.yml`                      | Automatic PR review via Claude Code                                                           |
 | `.github/workflows/claude.yml`                                  | Trigger Claude via @claude mentions in issues/PRs                                             |
 | `.github/workflows/release.yml`                                 | Triggers shared plugin-release workflow — version bump + GitHub release — on push to main     |
+| `.github/workflows/tests.yml`                                   | Runs the script tests on PRs and pushes to main                                               |
 | `.gitignore`                                                    | Git ignore patterns                                                                           |
 | `CLAUDE.md`                                                     | Project instructions, loaded every message                                                    |
 | `plugins/cc-content/.claude-plugin/plugin.json`                 | Plugin manifest                                                                               |
