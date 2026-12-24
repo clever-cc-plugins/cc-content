@@ -12,8 +12,8 @@ This repository distributes the `cc-content` Claude Code plugin — a suite of c
 | `.claude/guard-secret-files.sh`                                 | PreToolUse hook: blocks reads/edits/writes of secret .env files                               |
 | `.claude/settings.json`                                         | Permissions, hooks, environment variables                                                     |
 | `.claude/skills/refresh-ai-tells/SKILL.md`                      | Maintainer skill: manual, reviewed refresh of the AI-tells catalog (not shipped)              |
-| `.githooks/pre-commit`                                          | Secret scanning (gitleaks) + CLAUDE.md table sync                                             |
-| `.github/workflows/claude-code-review.yml`                      | Automatic PR review via Claude Code                                                           |
+| `.githooks/pre-commit`                                          | Date stamping of shared files, CLAUDE.md table sync, then secret scanning (gitleaks)          |
+| `.github/workflows/claude-code-review.yml`                      | Reviews PRs from trusted authors: Claude reads files only, a separate job posts the comment   |
 | `.github/workflows/claude.yml`                                  | Trigger Claude via @claude mentions in issues/PRs                                             |
 | `.github/workflows/release.yml`                                 | Triggers shared plugin-release workflow — version bump + GitHub release — on push to main     |
 | `.github/workflows/tests.yml`                                   | Runs the script tests on PRs and pushes to main                                               |

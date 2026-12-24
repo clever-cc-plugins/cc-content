@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
+# Stamp the 'Last updated' date of changed shared files
+bash scripts/stamp-shared-files.sh || exit 1
+
+# Keep CLAUDE.md config file table in sync
+bash scripts/sync-config-table.sh || exit 1
+
+# Secret scanning, last on purpose: the steps above stage changes of their own.
+# Requires gitleaks: brew install gitleaks  |  https://github.com/gitleaks/gitleaks
 if command -v gitleaks &> /dev/null; then
   gitleaks git --pre-commit --staged || exit 1
 else
   echo "Warning: gitleaks not installed — secret scanning skipped."
   echo "Install: brew install gitleaks (macOS) or https://github.com/gitleaks/gitleaks"
 fi
-
-# Stamp the 'Last updated' date of changed shared files
-bash scripts/stamp-shared-files.sh || exit 1
-
-# Keep CLAUDE.md config file table in sync
-bash scripts/sync-config-table.sh
