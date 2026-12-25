@@ -181,4 +181,4 @@ This step has two phases:
 **Explicit feedback.** Ask whether the output met expectations.
 
 - If the user provides a correction or states a standing preference, record it per the protocol's **Writing** section, with source `corrected` for a correction and `stated` for a preference.
-- Then follow the protocol's **Confirming** section. Then deliver a closing line: "✓ Draft ready. Move it into your design template for layout, then route it through legal/compliance review (if applicable) before publishing behind the gate." and exit.
+- Then follow the protocol's **Confirming** section. Then deliver a closing line: "✓ Draft ready. Move it into your design template for layout, then route it through legal/compliance review (if applicable) before publishing behind the gate." If the skill `/cc-visuals:text-graphics` is available, add one line: once the draft is saved as a file, that skill can draw the graphics for it in the project's own design. Then exit.
