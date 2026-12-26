@@ -84,6 +84,8 @@ Resolve the draft to humanize, in this order:
 
 ## Step 3: Detect AI markers (Pass 1)
 
+Scan only the text itself. Settings at the top of a file and HTML comments that are not from this skill hold no markers, because Step 4 leaves them unchanged.
+
 **Catalog markers.** Scan the draft against `../_shared/ai-tells.md` and count each catalog entry as its own marker type (vocabulary rows together as one), by that file's "How to use this catalog" rules:
 
 - Count entries whose scope fits the draft: `all` always; `marketing` for social posts, ads, landing pages, and marketing emails; `social` for social posts only.
@@ -192,7 +194,7 @@ Produce the rewritten draft. Rules:
    - If the brand voice allows casualness: use contractions, allow sentences to start with "And" or "But" where it reads naturally, vary sentence length, and use concrete times and specific details where the draft or the loaded context supplies them ("last Tuesday" instead of "recently" only if the date is known). Never invent a detail; list a missing one under Step 5's content findings.
    - If the brand voice is formal: keep contractions and casual openers out, but still vary sentence length, use specific details the draft or context supplies (never invented ones), and remove the same AI markers — formality and human-sounding prose are not opposites.
    - If no brand voice is loaded (degraded per Step 1): default to varied sentence length, concrete detail only where the draft supplies it, and marker removal only — do not guess a tone.
-5. **Intervene as much as necessary but as little as possible.** Preserve what already works in the draft; change only what a marker-removal or tone-calibration rule requires.
+5. **Intervene as much as necessary but as little as possible.** Preserve what already works in the draft; change only what a marker-removal or tone-calibration rule requires. Settings at the top of a file and HTML comments that are not from this skill stay unchanged and in place.
 
 ## Step 5: Delimited output
 
