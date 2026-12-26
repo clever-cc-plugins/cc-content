@@ -192,7 +192,7 @@ Produce the rewritten draft. Rules:
    - If the brand voice allows casualness: use contractions, allow sentences to start with "And" or "But" where it reads naturally, vary sentence length, and use concrete times and specific details where the draft or the loaded context supplies them ("last Tuesday" instead of "recently" only if the date is known). Never invent a detail; list a missing one under Step 5's content findings.
    - If the brand voice is formal: keep contractions and casual openers out, but still vary sentence length, use specific details the draft or context supplies (never invented ones), and remove the same AI markers — formality and human-sounding prose are not opposites.
    - If no brand voice is loaded (degraded per Step 1): default to varied sentence length, concrete detail only where the draft supplies it, and marker removal only — do not guess a tone.
-5. **Intervene as much as necessary but as little as possible.** Preserve what already works in the draft; change only what a marker-removal or tone-calibration rule requires.
+5. **Intervene as much as necessary but as little as possible.** Preserve what already works in the draft; change only what a marker-removal or tone-calibration rule requires. Settings at the top of a file and HTML comments that are not from this skill stay unchanged and in place.
 
 ## Step 5: Delimited output
 
