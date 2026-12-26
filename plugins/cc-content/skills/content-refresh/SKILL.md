@@ -98,7 +98,7 @@ Rewrite only the sections marked `update`, `expand` or `new section`, and remove
 - **Title tag, H1 and meta description:** change them only when the audit gives a reason (an outdated year, a mismatch with the searchers' intent, a CTR gap from the opportunities list). Keep the primary keyword per `../_shared/keyword-targets.md` → Placement. An approved title/meta suggestion from the opportunities list is used as is.
 - **Dates:** the publish date never changes. Suggest changing a shown "last updated" date only when at least one section was `update`, `expand` or `new section`; never for wording changes alone.
 
-Mark each changed section in the revised page with a comment on the line before it: `<!-- changed: update -->`, `<!-- changed: expand -->` or `<!-- changed: new section -->`. Mark a removed section with `<!-- changed: cut — <section title> -->`. The owner removes the markers before publishing. Settings at the top of a file and HTML comments that are not from this skill stay unchanged and in place.
+Mark each changed section in the revised page with a comment on the line before it: `<!-- changed: update -->`, `<!-- changed: expand -->` or `<!-- changed: new section -->`. Mark a removed section with `<!-- changed: cut — <section title> -->`. The owner removes the markers before publishing. Apart from the title, meta description and date rules above, settings at the top of a file and HTML comments that are not from this skill stay unchanged and in place.
 
 Check before showing:
 
