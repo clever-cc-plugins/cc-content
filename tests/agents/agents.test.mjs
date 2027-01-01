@@ -31,4 +31,10 @@ for (const skill of ["atomize", "gated-long-form-content"]) {
     const shipped = agents.map(({ name }) => `cc-content:${name}`);
     for (const type of types) assert.ok(shipped.includes(type), `${type} is not shipped by the plugin`);
   });
+
+  // Without `Agent` the dispatch can fail and the skill falls back to working without the agent.
+  test(`${skill} is allowed to dispatch agents`, () => {
+    const tools = read(`skills/${skill}/SKILL.md`).match(/^allowed-tools:(.*)$/m)?.[1] ?? "";
+    assert.ok(tools.split(",").some((tool) => tool.trim() === "Agent"), `${skill} does not allow the Agent tool`);
+  });
 }
