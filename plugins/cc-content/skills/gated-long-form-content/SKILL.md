@@ -5,7 +5,7 @@ description: >
   lead-generation content such as a whitepaper, guide, ebook, or research report.
   Invoke when the user says "write a whitepaper", "draft a lead-gen guide", "create an
   ebook", "draft a gated whitepaper", "generate a research report for lead gen".
-allowed-tools: Read, Write, Edit, Bash
+allowed-tools: Read, Write, Edit, Bash, Agent
 argument-hint: "[optional: path to campaign briefing file]"
 ---
 
@@ -152,10 +152,24 @@ for the six patterns, run its AI-tell check, and fix only the passages with a hi
 and audience terms intact. Where the brand voice asks for brevity or imagery, read
 it the way that file defines it — cut redundancy, not grammatical signposts.
 
-Internally verify against the quality checklist in `format-guidelines.md`. For
-every unchecked gate, revise the draft and re-check — do not present until
-every gate passes or the failure genuinely cannot be fixed (e.g. missing
-context), in which case surface it in the output rather than hiding it.
+Then have the draft checked by a **fresh agent**. You know what you meant to write, so you would read past the gaps; a reader without your reasoning doesn't. Do this for every asset, whatever its length. Call the Agent tool once with:
+
+- `subagent_type: "cc-content:draft-reviewer"` — the review agent this plugin ships. Its definition allows only the `Read` tool. Never substitute `general-purpose` or another agent type: those inherit a much broader tool surface.
+- `run_in_background: false`
+- `description`: `"Review <format label> draft"`
+- `prompt`: a **self-contained** brief (the agent has no access to this conversation) containing:
+  1. The complete draft, verbatim, including `[TODO: ...]` placeholders, the gating recommendation, and the form-field count. State that placeholders are intentional and not findings.
+  2. The format label, the draft's word count, the output language, and the audience line from Step 3, marked as confirmed by the user.
+  3. File paths for the agent to `Read` itself: `format-guidelines.md` from this skill's folder, `../_shared/readability-patterns.md`, `../_shared/ai-tells.md`, every context file loaded in Step 1, and the campaign briefing from Step 2 if there is one. Resolve `${CLAUDE_SKILL_DIR}` first (e.g. run `echo "$CLAUDE_SKILL_DIR"`) and pass absolute paths; the agent can't expand it.
+  4. The read-scope constraint: read **only** the files listed.
+  5. The task: check the draft against every gate of the "Quality Checklist" in `format-guidelines.md`, using the sections that match the confirmed audience line. For the readability gate, check the text itself for the patterns instead of whether a pass was run.
+  6. The return contract: return **only** one entry per failed gate or separate problem, with the gate, the location (section plus a short verbatim quote, or the section where something is missing), what is wrong, and the kind of fix it needs; then one line listing the gates that passed. If nothing failed, say "No findings".
+
+Do **not** pass the reasoning behind the draft: no framework or persuasion notes from Steps 5–6, no explanations of choices, and no passages you are unsure about.
+
+If the agent type isn't available, or the dispatch fails or returns nothing usable, check the draft against the checklist yourself and add this line below the draft: `Note: checked by the writer only, the independent review did not run.`
+
+Fix every finding in the draft with the smallest change that resolves it, then re-check the affected gates yourself; don't dispatch a second review. Never invent a fact, number, or case to close a finding. If a finding can't be fixed (e.g. missing context) or you disagree with it because it contradicts the loaded context or the user's input, keep the passage and list the finding with a one-line reason under `Open review findings:` below the draft rather than hiding it.
 
 Present the output in a clearly delimited block showing the content and its word
 count:
@@ -167,6 +181,8 @@ count:
 <content>
 ─────────────────────────────────────────────
 Word count: <N>
+Open review findings: <finding and reason, one per line — omit if none>
+Note: <only if the independent review did not run — omit otherwise>
 ```
 
 If output is degraded (a required context need is uncovered), prepend:
