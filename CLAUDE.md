@@ -20,6 +20,7 @@ This repository distributes the `cc-content` Claude Code plugin — a suite of c
 | `.gitignore`                                                    | Git ignore patterns                                                                           |
 | `CLAUDE.md`                                                     | Project instructions, loaded every message                                                    |
 | `plugins/cc-content/.claude-plugin/plugin.json`                 | Plugin manifest                                                                               |
+| `plugins/cc-content/agents/format-drafter.md`                   | Agent: Read-only drafting subagent, dispatched by `atomize` once per format                   |
 | `plugins/cc-content/skills/atomize/SKILL.md`                    | Skill: Repurpose one core message across multiple formats in a single run                     |
 | `plugins/cc-content/skills/blog-article/SKILL.md`               | Skill: Draft blog articles                                                                    |
 | `plugins/cc-content/skills/brand-voice/SKILL.md`                | Skill: Build or refine a brand voice guide from samples, interview, and project context       |
@@ -48,11 +49,11 @@ This repository distributes the `cc-content` Claude Code plugin — a suite of c
 
 ## Plugin Structure
 
-Skills live in `plugins/cc-content/skills/`, one subdirectory per skill containing a `SKILL.md` and any companion files. Shared reference files go in `plugins/cc-content/skills/_shared/`.
+Skills live in `plugins/cc-content/skills/`, one subdirectory per skill containing a `SKILL.md` and any companion files. Shared reference files go in `plugins/cc-content/skills/_shared/`. Agents that skills dispatch live in `plugins/cc-content/agents/` and are addressed as `cc-content:<name>`; give each a `tools` allowlist, because without one an agent inherits every tool.
 
 ## Tests
 
-Run `node --test tests/brand-voice/` from the repo root (Node 18+, no dependencies). See `tests/brand-voice/README.md` for the dry-run scenarios. Run `bash tests/stamp-shared-files/test.sh` to test the pre-commit date stamping. Run `node --test tests/ai-tells/` after editing `_shared/ai-tells.md` (checks the catalog's table format, allowed values, and source keys). After changing `humanize/SKILL.md` or the counting rules in `_shared/ai-tells.md`, re-run the dry-run scenarios in `tests/humanize/README.md`.
+Run `node --test tests/brand-voice/` from the repo root (Node 18+, no dependencies). See `tests/brand-voice/README.md` for the dry-run scenarios. Run `bash tests/stamp-shared-files/test.sh` to test the pre-commit date stamping. Run `node --test tests/ai-tells/` after editing `_shared/ai-tells.md` (checks the catalog's table format, allowed values, and source keys). Run `node --test tests/agents/*.test.mjs` after editing an agent or its dispatch in `atomize` (checks the `tools` allowlists and the dispatched agent name). After changing `humanize/SKILL.md` or the counting rules in `_shared/ai-tells.md`, re-run the dry-run scenarios in `tests/humanize/README.md`.
 
 ## Don't
 
