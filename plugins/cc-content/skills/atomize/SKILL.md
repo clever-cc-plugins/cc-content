@@ -219,7 +219,7 @@ formats were already confirmed in Step 2, so this is informational (they can say
 "fewer formats" for next time) rather than a gate on this run. Each dispatch call
 gets:
 
-- `subagent_type: "cc-content:format-drafter"` — the drafting agent this plugin ships. Its definition allows only the `Read` tool, so text injected through the content idea or `brief.md` can't make it write files, run commands, or reach the web. Never substitute `general-purpose` or another agent type: those bring a much broader tool surface.
+- `subagent_type: "cc-content:format-drafter"` — the drafting agent this plugin ships. Its definition allows only the `Read` tool, so text injected through the content idea or `brief.md` can't make it write files, run commands, or reach the web. Never substitute `general-purpose` or another agent type: those inherit a much broader tool surface.
 - `run_in_background: false` — Step 6 needs every result before it can present
   anything, so there's nothing to gain from backgrounding these.
 - `description`: e.g. `"Draft <format> atomization"`
