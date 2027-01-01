@@ -163,11 +163,13 @@ Then have the draft checked by a **fresh agent**. You know what you meant to wri
   3. File paths for the agent to `Read` itself: `format-guidelines.md` from this skill's folder, `../_shared/readability-patterns.md`, `../_shared/ai-tells.md`, every context file loaded in Step 1, and the campaign briefing from Step 2 if there is one. Resolve `${CLAUDE_SKILL_DIR}` first (e.g. run `echo "$CLAUDE_SKILL_DIR"`) and pass absolute paths; the agent can't expand it.
   4. The read-scope constraint: read **only** the files listed.
   5. The task: check the draft against every gate of the "Quality Checklist" in `format-guidelines.md`, using the sections that match the confirmed audience line. For the readability gate, check the text itself for the patterns instead of whether a pass was run.
-  6. The return contract: return **only** one entry per failed gate or separate problem, with the gate, the location (section plus a short verbatim quote, or the section where something is missing), what is wrong, and the kind of fix it needs; then one line listing the gates that passed. If nothing failed, say "No findings".
+  6. The return contract: return **only** one entry per failed gate or separate problem, with the gate, the location (section plus a short verbatim quote, or the section where something is missing), what is wrong, and the kind of fix it needs; then one line listing the gates that passed, and one line naming any listed file it could not read and the gates it could not check because of that. If nothing failed, say "No findings" in place of the entries.
 
 Do **not** pass the reasoning behind the draft: no framework or persuasion notes from Steps 5–6, no explanations of choices, and no passages you are unsure about.
 
 If the agent type isn't available, or the dispatch fails or returns nothing usable, check the draft against the checklist yourself and add this line below the draft: `Note: checked by the writer only, the independent review did not run.`
+
+If the agent names a file it could not read, check the gates it left open yourself and add this line below the draft: `Note: independent review incomplete, could not read <file>; the writer checked <gates>.`
 
 Fix every finding in the draft with the smallest change that resolves it, then re-check the affected gates yourself; don't dispatch a second review. Never invent a fact, number, or case to close a finding. If a finding can't be fixed (e.g. missing context) or you disagree with it because it contradicts the loaded context or the user's input, keep the passage and list the finding with a one-line reason under `Open review findings:` below the draft rather than hiding it.
 
@@ -182,7 +184,7 @@ count:
 ─────────────────────────────────────────────
 Word count: <N>
 Open review findings: <finding and reason, one per line — omit if none>
-Note: <only if the independent review did not run — omit otherwise>
+Note: <only if the independent review did not run or was incomplete — omit otherwise>
 ```
 
 If output is degraded (a required context need is uncovered), prepend:
