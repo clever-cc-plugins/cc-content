@@ -54,3 +54,11 @@ test("refresh audits page questions, also without a keyword", () => {
   assert.match(step5, /unanswered question/);
   assert.match(text, /^Page questions: /m);
 });
+
+test("press release aims at coverage, not at signals", () => {
+  const text = read("press-release/format-guidelines.md");
+  assert.doesNotMatch(text, /AI systems\s+reward/);
+  assert.doesNotMatch(text, /AI-system pickup/);
+  assert.match(text, /coverage is the goal/);
+  assert.match(read("press-release/SKILL.md"), /offsite plan/i);
+});
