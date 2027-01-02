@@ -155,8 +155,10 @@ Concrete formatting rules:
   "twenty-three ways").
 - **Generous white space.** Density should be high _within_ paragraphs and low
   _between_ them.
-- **Single H1, descriptive H2/H3 nesting.** Required for SEO and for paragraph-snippet
-  optimization (a 40–60-word direct answer near the top wins many featured snippets).
+- **Single H1, descriptive H2/H3 nesting.** Required for SEO and orientation. The main
+  question gets a direct, complete answer in one passage that stands on its own, early
+  enough for a reader who came with exactly this question. There is no proven ideal
+  length for it.
 - **Mobile-first defaults.** 58–64% of global web traffic is mobile (StatCounter).
   Minimum 16px font size, 44px+ touch targets, single-column layouts, even shorter
   paragraphs.
@@ -381,8 +383,9 @@ Every draft must pass these gates before it is presented to the owner.
 - [ ] Image plan included: at least one image per ~300–400 words, with descriptive alt
       text noted in the draft (placeholders if visuals are produced separately)
 - [ ] Single H1; H2 / H3 hierarchy is consistent and unambiguous
-- [ ] If SEO is a stated goal: a 40–60-word direct answer to the main query appears
-      near the top of the post (paragraph-snippet candidate)
+- [ ] The main question is answered directly and completely in one passage that stands on
+      its own, early in the post
+- [ ] When there are page questions: each is answered in a passage that stands on its own, or reported as open; none was answered from guesswork (`../_shared/page-questions.md`)
 - [ ] Meta description (~150–160 chars) is drafted as part of the deliverable
 - [ ] When a keyword target applies: the primary keyword appears within the first 100 words
 - [ ] When a keyword target applies: the meta description and at least one fitting image's alt text contain the primary keyword

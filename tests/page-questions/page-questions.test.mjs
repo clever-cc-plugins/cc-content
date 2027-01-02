@@ -21,3 +21,20 @@ test("shared reference covers sources, limits and open questions", () => {
   assert.match(text, /never invent/i);
   assert.doesNotMatch(text, /\d+\s*[–-]\s*\d+[ -]words?/);
 });
+
+test("writing skills use and report the page questions", () => {
+  for (const s of ["blog-article", "landing-page"]) {
+    const text = read(`${s}/SKILL.md`);
+    assert.match(text, /page-questions\.md/, s);
+    assert.match(text, /^(- )?\**Page questions:/m, s);
+    assert.match(
+      read(`${s}/format-guidelines.md`),
+      /- \[ \] .*page questions/i,
+      s,
+    );
+  }
+});
+
+test("the unsupported word count is gone", () => {
+  assert.doesNotMatch(read("blog-article/format-guidelines.md"), /40[–-]60/);
+});
