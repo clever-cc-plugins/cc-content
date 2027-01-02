@@ -412,4 +412,6 @@ Before presenting output, verify:
       noun-verbs, or objects acting like people
 - [ ] CTA is singular and matches the stated goal
 - [ ] When a keyword target applies or SEO is a stated goal: the SEO block has a title tag (≤ 60 characters where possible), a meta description (~150–160 characters), one H1, the primary keyword within the first 100 words, and alt-text suggestions
+- [ ] The page says in plain text what the offer is, for whom, where it is available, and what it costs or how the price is formed, as far as known
+- [ ] When there are page questions: those that help the visitor decide are answered, the others are reported; the page wasn't stretched for them (`../_shared/page-questions.md`)
 - [ ] When a keyword target applies: a conflict between message match and the keyword is resolved in favor of the message-matched headline, with the keyword in the subheadline and title tag, and the output reports the keyword target's source and placements

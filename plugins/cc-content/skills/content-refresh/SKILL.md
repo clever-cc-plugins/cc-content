@@ -9,6 +9,7 @@ argument-hint: "[URL, file path, or pasted page text]"
 @../\_shared/serp-comparison.md **Read when:** running the comparison in Step 4
 @../\_shared/keyword-targets.md **Read when:** finding the page's keyword target in Step 3
 @../\_shared/readability-patterns.md **Read when:** running the readability pass in Step 6
+@../\_shared/page-questions.md **Read when:** finding the page's questions in Step 3
 @../\_shared/own-contribution.md **Read when:** judging a blog article as a whole in Step 5, and before writing new passages in Step 6
 
 # Content Refresh Skill
@@ -39,6 +40,7 @@ If several `## Context files` tables exist, rows from more specific CLAUDE.md fi
 | Output language         | Default language, locale, or region                                                             |
 | Format-specific rules   | Blog or landing-page rules: mandatory sections, SEO conventions, link policies, legal notices   |
 | Keyword targets         | Keyword map (primary keyword per URL/page, title/H1)                                            |
+| Page questions          | AI visibility results or a set of questions per page                                            |
 | SEO opportunities       | A ranked SEO fix list per URL (position, clicks, CTR gap, title/meta suggestions, before/after) |
 
 **If no context table is found**, ask once whether to pause and run `/content-onboarding` or continue without project context; stop if pause, note "generating without project context" if continue.
@@ -59,11 +61,13 @@ For a landing page, also infer its goal, funnel stage and content type (e.g. a s
 
 Note the page's **last-updated date** if it shows one, and its sections at H2 level (H3 for long sections). These sections are the units of the audit.
 
-## Step 3: Keyword target
+## Step 3: Keyword target and page questions
 
-If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row (with the page's URL as the named URL), Special rows, and Precedence and collision check. Special rows apply here as written: a `redirect` or `removed` row means this URL shouldn't be refreshed (name the target and ask which page is meant); a `none` row means no SEO changes, and the refresh covers accuracy only.
+If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row (with the page's URL as the named URL), Special rows, and Precedence and collision check. Special rows apply here as written: a `redirect` or `removed` row means this URL shouldn't be refreshed (name the target and ask which page is meant); a `none` row means no SEO changes, and the refresh covers accuracy and the page questions allowed below only.
 
-If no map row applies, ask once for the target keyword, offering the page's H1 topic as a suggestion. Without a keyword, or for a `none` row, run the refresh on accuracy only: skip Step 4, allow only `keep`, `update` and `cut` in Step 5, leave the title tag, H1 and meta description as they are, and say so.
+If no map row applies, ask once for the target keyword, offering the page's H1 topic as a suggestion. Without a keyword, or for a `none` row, skip Step 4, leave the title tag, H1 and meta description as they are, and say so. In Step 5, allow only `keep`, `update` and `cut`, plus `expand` and `new section` for page questions.
+
+**Page questions.** Collect the questions for this page per `../_shared/page-questions.md` → Finding the questions (source 4 only after Step 4 ran), and show them with the keyword question or the audit, whichever comes first. For a `none` row, propose none yourself and use only questions the owner names and rows marked `approved` or `changed`: the page isn't meant to rank, so a mere suggestion adds no content to it. Name the others in the report as held back until they're approved.
 
 If an **SEO opportunities** list is registered (for example the one cc-concept's `seo-opportunities` skill writes), read its row(s) for this URL: position, clicks, impressions, the finding type and any title/meta suggestion. They inform Steps 5 and 7.
 
@@ -98,13 +102,15 @@ The owner decides. Options 2 and 3 end this skill: change no other page and set 
 
 - `keep` — still accurate and complete for this keyword and audience.
 - `update` — outdated facts, figures, versions, prices, screenshots described in text, broken or old references.
-- `expand` — missing a subtopic that all results cover (or some where it fits the audience and goal), or that the recommended angle needs. Expansions stay within the length range of the page's content type and funnel stage from Step 2: a short landing page is not measured against long guides.
+- `expand` — missing a subtopic that all results cover (or some where it fits the audience and goal), or that the recommended angle needs, or an unanswered question of the page that the section should answer. Expansions stay within the length range of the page's content type and funnel stage from Step 2: a short landing page is not measured against long guides.
 - `cut` — only for content that is wrong and can't be corrected, or that duplicates another section. Never for length.
-- `new section` — a subtopic the page lacks entirely; name where it goes.
+- `new section` — a subtopic the page lacks entirely, or an unanswered question that fits no existing section; name where it goes.
+
+**Page questions in the audit.** Check each question: answered, partly answered or an unanswered question, per `../_shared/page-questions.md` → Using them, Limits and Reporting. The question is then the source of the verdict ("page question: …"). If neither the page, the context nor a citable source has the answer, ask the owner with the audit table; without an answer, the question stays open and no section changes for it. Questions alone never make a page `distinct`, and answering them is no substitute for an own contribution.
 
 Also check: the title tag, H1 and meta description (only change them for a reason, see Step 6), internal links to pages that no longer exist, and the call to action against the page's goal. If the CTA changes, it changes in every instance of the CTA on the page: each section holding one becomes `update` (CTA only), so the page never shows two competing CTAs. For a landing page, audit the form and consent wording against the privacy and consent rules in `../landing-page/format-guidelines.md`: flag each problem in the audit (e.g. a pre-ticked or bundled marketing consent) and ask the owner for the legal wording; never write consent text yourself.
 
-Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why (if the comparison was skipped, leave out the part about the top results), and stop: no rewrite and no date change. If the owner chose to refresh an `interchangeable` page as is and nothing needs a change, stop the same way with "The facts are current; the page stays interchangeable by your choice."
+Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep`, no page question is open that the owner or a source can answer (held-back ones don't count), and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why (if the comparison was skipped, leave out the part about the top results; name questions that stay open), and stop: no rewrite and no date change. If the owner chose to refresh an `interchangeable` page as is and nothing needs a change, stop the same way with "The facts are current; the page stays interchangeable by your choice."
 
 ## Step 6: Rewrite
 
@@ -151,6 +157,7 @@ Last-updated date: <suggested new date, or "leave as is">
 SERP comparison: <source, retrieval date>   (or: comparison was skipped — <reason>)
 Page verdict: <distinct | interchangeable before this refresh | not checked> — <reason>
 Own contribution: <one line> — <source>   (only for an interchangeable page; or: none (owner's choice))
+Page questions: <answered n of m; which are open, left out or held back, and why>   (only when there were questions)
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 ─────────────────────────────────────────────

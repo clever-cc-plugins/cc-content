@@ -12,6 +12,7 @@ argument-hint: "[optional: path to campaign briefing file]"
 @../\_shared/storytelling-frameworks.md **Read when:** selecting a narrative framework
 @../\_shared/persuasion-principles.md **Read when:** selecting persuasion principles
 @../\_shared/readability-patterns.md **Read when:** running the readability pass in Step 7
+@../\_shared/page-questions.md **Read when:** collecting the page's questions in Step 4
 
 # Landing Page Skill
 
@@ -59,6 +60,7 @@ work out what it covers, and map the loaded files to the skill's content needs:
 | Output language         | Default language, locale, or region                                                                                     |
 | Format-specific rules   | Rules governing landing pages specifically (e.g. legal disclaimers, domain/hosting constraints, approved form-provider) |
 | Keyword targets         | Keyword map (primary keyword per URL/page, title/H1); no cluster fallback for landing pages                             |
+| Page questions          | AI visibility results or a set of questions per page                                                                    |
 
 Where multiple files plausibly cover the same need, pick the one whose Summary best
 fits the task at hand and note the choice.
@@ -68,7 +70,7 @@ never "no `writing-style` row". Gate on two needs only: if no loaded file plausi
 covers **brand voice**, or none covers **organization background**, ask once whether
 this is intentional or whether the user should pause and run `/content-onboarding`.
 Same pause / DEGRADED OUTPUT pattern as all output-format skills. For absent audience,
-language, format-specific rules, or keyword targets: note silently and continue — never ask.
+language, format-specific rules, keyword targets, or page questions: note silently and continue — never ask.
 
 See `../_shared/context-categories.md` for the full guide to common context patterns
 and the authoring rules this step follows.
@@ -115,6 +117,8 @@ webinar, a demo, or a direct purchase?" and wait.
 
 If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, and Precedence and collision check once the topic is known (no cluster fallback for landing pages).
 
+Collect the page's questions per `../_shared/page-questions.md` → Finding the questions, and show them in the same message as the keyword target, if there is one. If a question set is registered and the page's address isn't known, ask for the page's URL in that message.
+
 ## Step 5: Select storytelling framework
 
 Read `../_shared/storytelling-frameworks.md` and follow its selection process. Apply
@@ -141,6 +145,8 @@ section, social proof, closing CTA), and include:
 - Headline and subheadline (message-matched to the campaign brief/ad copy if one
   was loaded)
 - Primary CTA copy, stated once and repeated identically at each section break
+- The offer in plain text: what it is, for whom, where it is available, and what it costs or how the price is formed, as far as the context allows. A missing fact becomes a `[TODO: ...]` only if visitors need it to decide
+- Answers to the page questions from Step 4, per `../_shared/page-questions.md` → Using them and Limits: only those that help the visitor decide, without stretching the page. The closing summary reports the rest
 - Form field list, sized to the confirmed funnel stage and goal — state which
   fields were included and why
 - Social proof placement and content (specific, attributed, recent — per
@@ -170,6 +176,10 @@ generated page rather than guessing, and call it out in the closing summary.
 
 Present the output in a clearly delimited block showing the content and its word
 count, organized by section (Header / Hero / Value / Social proof / CTA / SEO block when present).
+
+When there were page questions, add to the closing summary:
+
+**Page questions:** <answered n of m; which are open or left out, and why>, worded per `../_shared/page-questions.md` → Reporting
 
 If output is degraded (a required context need is uncovered), prepend:
 `⚠ DEGRADED OUTPUT — generated without: <list of missing needs>`

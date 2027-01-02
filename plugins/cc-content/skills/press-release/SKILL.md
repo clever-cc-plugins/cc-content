@@ -111,8 +111,8 @@ Proceed to Step 3.
 Use the loaded audience and organization context and campaign brief (if any) to infer:
 
 1. **Audience type:** B2B or B2C (or mixed)
-2. **Primary distribution goal:** direct-to-journalist pickup, SEO/backlink/brand-entity
-   via wire placement, or owned record-of-announcement
+2. **Primary distribution goal:** direct-to-journalist pickup, distribution via a
+   wire service, or owned record-of-announcement
 3. **Audience expertise level:** novice, familiar, or expert in the topic domain
 
 If the loaded context does not support a confident inference, ask the owner the
@@ -142,6 +142,8 @@ Ask:
 > for example: 'We shipped a dark mode feature', 'We raised $5M Series A',
 > 'We hired a new CTO', 'We launched a partnership with [Company]'. I'll ask
 > follow-up questions if I need more."
+
+**Offsite plan.** If a registered context file holds an offsite plan with occasions (for example the one cc-concept's `ai-visibility` skill writes), add up to three occasions to this question: those that suit press work, aren't `dropped` and have passed their news test or only miss something that can still be supplied. Name what is missing. If the owner picks such an occasion, ask for the missing part first; until it is supplied, it stands in the draft as `[TODO: …]` (the readability pass leaves that marker in place), and the output says the release isn't ready to send. Ask which one applies, or whether it's something else. Take over facts only as the plan or the owner states them, and ask before using a detail the plan marks as confidential. Without such a plan, don't mention it.
 
 Wait for the answer. Read the details and determine what additional information
 is required for a complete release:
@@ -253,6 +255,8 @@ Repeat until the user confirms quality or explicitly says "ship it" / "that's re
 When the user confirms quality or skips feedback, follow the protocol's **Confirming** section.
 
 Then deliver a closing line:
+
+If a `[TODO: …]` is left in the draft, say "The release is not ready to send: [what is missing]" instead of:
 
 > "✓ Press release ready. You can paste this into your newsroom, send it to journalists,
 > or submit it to a wire service. See `format-guidelines.md` for distribution guidance."

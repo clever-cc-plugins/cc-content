@@ -15,6 +15,7 @@ argument-hint: "[optional: path to campaign briefing file]"
 @../\_shared/persuasion-principles.md **Read when:** selecting persuasion principles in Step 6
 @../\_shared/readability-patterns.md **Read when:** running the readability pass in Step 7
 @../\_shared/own-contribution.md **Read when:** collecting the own contribution in Step 4
+@../\_shared/page-questions.md **Read when:** collecting the page's questions in Step 4
 
 # Blog Article Skill
 
@@ -67,6 +68,7 @@ Map the loaded files to these content needs:
 | Output language         | Default language, locale, or region                                                      |
 | Blog-specific rules     | Mandatory sections, SEO conventions, author-bio, link policies, structure                |
 | Keyword targets         | Keyword map (primary keyword per URL/page, title/H1) or keyword-validated topic clusters |
+| Page questions          | AI visibility results or a set of questions per page                                     |
 
 **When multiple files plausibly cover the same need**, pick the one whose Summary
 best fits this specific task. For example: if one file's Summary says "casual, inclusive —
@@ -85,7 +87,7 @@ If no loaded file plausibly covers **brand voice**, ask once:
 
 Apply the same ask for **organization background** if no loaded file covers it.
 
-For absent audience, language, blog-specific rules, or keyword targets: note silently and continue.
+For absent audience, language, blog-specific rules, keyword targets, or page questions: note silently and continue.
 
 After loading and assessing, note which files were loaded and which need each covers.
 Proceed to Step 2.
@@ -157,6 +159,7 @@ materially shape the draft:
   table): definitional · how-to · listicle · comparison · pillar / ultimate
   guide · POV / thought leadership · news / trend · newsletter version.
 - **SEO target keyword and search intent.** If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, Precedence and collision check, and Cluster fallback, whether or not SEO was named as a goal. A confirmed target fills both inputs (intent from the row's `intent` or the cluster; if that says `not checked` or is missing, infer the intent and confirm it) and makes SEO a goal; don't ask for them again. Otherwise, if SEO is a goal, ask for the target keyword and search intent. Without them, do not invent a target keyword — flag SEO as "not applied" in the final output instead.
+- **Page questions.** Collect the questions this article should answer per `../_shared/page-questions.md` → Finding the questions, in the same message as the keyword. If a question set is registered and neither the owner nor the keyword map row gives the page's address, ask for the page's URL there too.
 - **Required mandatory elements** specific to this project — for example:
   - A specific word count constraint that overrides the working range
   - Mandatory section headers (e.g., "TL;DR", "Key Takeaways", "FAQ")
@@ -209,6 +212,7 @@ Produce a complete blog article that:
   is a goal) includes the target keyword
 - Includes a **meta description** (~150–160 chars) drafted alongside the post
 - When a keyword target applies, follows `../_shared/keyword-targets.md` → Placement and Reporting (title tag, H1, first 100 words, meta description, alt text; source and placements reported at the end)
+- Answers the page questions from Step 4 per `../_shared/page-questions.md` → Using them, Limits and Reporting; open ones are reported, not filled
 - Builds the thesis on the **own contribution** from Step 4, per `../_shared/own-contribution.md` → Using it; if the owner continued without one, adds no invented case, figure or opinion in its place
 - Marks facts that no one has confirmed, per `../_shared/own-contribution.md` → Facts from elsewhere
 - Opens the body with a **hook** that uses one of the four mechanisms
@@ -273,6 +277,7 @@ Open checks: <every [check: …] in the text, or "none">
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 SERP comparison: <source, retrieval date>   (only when the brief step ran)
+Page questions: <answered n of m; which are open or left out, and why>   (only when there were questions)
 ─────────────────────────────────────────────
 ```
 

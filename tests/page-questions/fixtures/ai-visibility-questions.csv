@@ -1,0 +1,8 @@
+question_id,market,question,stage,kind,cluster,target_url,page_status,source,decision,note
+es-ES-01,es-ES,¿Por qué mi pluma estilográfica deja de escribir si no la uso?,learn,unbranded,cuidado,https://www.tintalenta.example/es/pluma-no-escribe/,no page,support,approved,
+es-ES-02,es-ES,¿Cómo se limpia una pluma con tinta seca?,learn,unbranded,cuidado,https://tintalenta.example/es/pluma-no-escribe,no page,People Also Ask,proposed,
+es-ES-03,es-ES,¿Cuánto cuesta reparar una pluma estilográfica?,decide,unbranded,reparación,https://tintalenta.example/es/pluma-no-escribe,no page,sales,changed,
+es-ES-04,es-ES,¿Qué tinta no se seca nunca?,learn,unbranded,cuidado,https://tintalenta.example/es/pluma-no-escribe,no page,derived from cluster,dropped,
+ja-JP-01,ja-JP,万年筆のペン先調整はいくらかかりますか？,decide,unbranded,調整,https://tintalenta.example/ja/workshop/,partial,sales,proposed,
+ja-JP-02,ja-JP,ペン先調整はその場で終わりますか？,decide,unbranded,調整,https://tintalenta.example/ja/workshop/,no page,support,proposed,
+ja-JP-03,ja-JP,万年筆の歴史を教えてください,learn,unbranded,,https://tintalenta.example/ja/workshop/,no page,derived from cluster,proposed,

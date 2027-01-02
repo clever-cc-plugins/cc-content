@@ -183,7 +183,9 @@ not funnel progression. ⚠ KNOWLEDGE-BASED characterization supported by the re
 finding that no source frames a press release as a MOFU/BOFU nurture tool.
 
 Instead, press releases in 2026 serve **three distinct functions simultaneously**.
-Treat all three as legitimate goals a press release can serve:
+Treat all three as legitimate goals a press release can serve. In all of them, the release
+is the trigger and coverage is the goal: what others write about the news is worth more to
+readers, search engines and AI answers than the release itself.
 
 ### 1. Direct-to-journalist media pickup
 
@@ -204,28 +206,22 @@ goal of earned media coverage.
   is described as the single biggest factor in open rates. [Sharism.org, Press Release
   SEO 2026]
 
-### 2. SEO / backlink and brand-entity signal via quality wire placement
+### 2. Distribution via a wire service
 
-**Goal:** Distribution through high-domain-authority wire services (PR Newswire,
-Business Wire, GlobeNewswire, etc.) for backlinks, multi-site presence, and brand-entity
-signals that both Google and AI systems reward.
+**Goal:** Reach newsrooms and databases beyond the own contacts, and leave a findable
+record of the announcement on other sites.
 
 **Calibration:**
 
-- **Headline:** should contain the primary keyword naturally (not keyword-stuffed)
-- **Quotable leads:** releases with distinct, extractable claims in the opening
-  paragraph reward aggregator/AI-system pickup more than generic boilerplate language
-- **Publisher quality matters more than distribution volume:** wire-service-distributed
-  links require `rel="nofollow"` and do not pass PageRank directly. However,
-  **strategic distribution through quality, high-domain-authority outlets still
-  delivers measurable brand-entity signals and multi-site presence** that both Google
-  and AI systems reward — SEO value now depends on publisher quality, not distribution
-  volume. [Sharism.org, ibid.; EasyPRwire / RedPress, Press Release SEO Guide]
+- **Headline:** contains the term readers would search for, where it reads naturally
+- **Opening paragraph:** states the news as a distinct claim that can be quoted on its own
+- **Quality over volume:** a few services that newsrooms in this market and field really
+  use, not a mass mailing across low-quality portals
+- **Links:** wire-distributed links carry `rel="nofollow"` and aren't a ranking lever.
+  Don't promise effects on search rankings or AI answers: copies of a release on wire
+  pages are rarely cited, independent coverage is what counts
 - **Cost reality:** $400–$1,500+ per release depending on targeting and wire service
-  tier. [Sharism.org, ibid.]
-- **Why it still works (but differently):** the era of blasting 500-word releases
-  across low-quality wires for link juice is over, but the practice still works when
-  paired with quality targeting and distinct claims. [EasyPRwire / RedPress, ibid.]
+  tier. [Sharism.org, ibid.] Weigh it against writing personally to ten fitting newsrooms
 
 ### 3. Owned record-of-announcement
 
@@ -236,14 +232,14 @@ a company newsroom or website — even absent any third-party pickup.
 
 - **Format and placement:** publish to a dedicated newsroom page with consistent
   navigation and archive capability so the release remains discoverable
-- **Length:** can range wider (300–600 words) since it serves a reference/SEO
-  function for future readers
+- **Length:** can range wider (300–600 words) since it serves as a reference
+  for future readers
 - **Quotes and context:** can include internal perspective and company positioning
   that might feel promotional in a press pitch, because the audience is already
   internal or brand-aware
 - **Why it matters:** even if journalists do not pick it up, the release becomes
-  part of the company's public record and contributes to brand-entity signals over
-  time. ⚠ KNOWLEDGE-BASED inference from the research finding that press releases
+  part of the company's public record, and journalists, customers and partners can
+  check the facts there later. ⚠ KNOWLEDGE-BASED inference from the research finding that press releases
   serve this function.
 
 ---
@@ -269,7 +265,7 @@ a company newsroom or website — even absent any third-party pickup.
 - [ ] **Boilerplate:** 50–100 words, third person, covers who the company is/helps,
       what it makes/does, where it's located
 - [ ] **Media contact:** full name, title, phone, email at the end
-- [ ] **Audience type, goal (pickup / SEO / owned record), and distribution channel
+- [ ] **Audience type, goal (pickup / wire distribution / owned record), and distribution channel
       confirmed with user**
 - [ ] **Tone consistent with brand voice** (if loaded)
 - [ ] Readability pass run (`../_shared/readability-patterns.md`): no clusters of
