@@ -9,10 +9,11 @@ All fixtures are fictional. Do not add real client texts.
 - `fixtures/en-social-post.md`: a LinkedIn post for a fictional sleep-tracking ring.
 - `fixtures/de-blog-paragraphs.md`: four German blog paragraphs for a fictional conveyor manufacturer.
 - `fixtures/en-personal-email.md`: a short personal email between colleagues.
+- `fixtures/en-blog-open-checks.md`: blog paragraphs for a fictional workshop supplier, with open `[check: …]` and `[TODO: …]` markers.
 
 ## Dry-Run Scenarios
 
-Run each in a scratch project outside the repo. Register a short brand-voice note under `## Context files` in the scratch `CLAUDE.md` (for H1 and H3: "plain, friendly English, contractions OK, at most one dash per paragraph"; for H2: „sachlich, Sie-Ansprache, Gedankenstriche sparsam“). Run `/cc-content:humanize <fixture path>` and follow `SKILL.md` literally.
+Run each in a scratch project outside the repo. Register a short brand-voice note under `## Context files` in the scratch `CLAUDE.md` (for H1, H3 and H4: "plain, friendly English, contractions OK, at most one dash per paragraph"; for H2: „sachlich, Sie-Ansprache, Gedankenstriche sparsam“). Run `/cc-content:humanize <fixture path>` and follow `SKILL.md` literally.
 
 ### H1, English LinkedIn post
 
@@ -33,3 +34,11 @@ Run each in a scratch project outside the repo. Register a short brand-voice not
 - **Must stay and must not count:** "I hope this helps." It is written by the sender to the recipient, not chatbot meta-talk.
 - **Must not count:** the offer "If you want, I can introduce you…" (a real next step); the ask "Would Thursday at 10 work for a short call?" (an email ask phrased as a question is the call to action, not a reflex closing question).
 - Expected result: few or no markers; the draft comes back nearly unchanged.
+
+### H4, draft with open checks
+
+- **Must stay word for word:** both `[check: …]` markers and the `[TODO: …]` marker. Each `[check: …]` marker stays directly after its claim, even when the text around it is reworded.
+- **Must not count:** anything inside a marker, such as the dash in the first one, or the markers themselves.
+- **Must count:** "It's not just a cost problem, it's a health problem"; importance flagging ("This matters because"); the reflex closing question ("What about you?").
+- **Must not fill in or drop** the marked claims: no source, limit value or regulation name is added, and the 20 percent stay.
+- **Must say** below the output block that the markers have to be resolved before publishing.

@@ -8,13 +8,15 @@
 
 ## Dry-Run Scenarios
 
-One run covers all three. Do two or three runs, because a single pass of R2 can be luck. Dispatch `cc-content:draft-reviewer`. To test uncommitted changes without installing the plugin, dispatch a general-purpose agent instead and tell it to read `draft-reviewer.md` first and act as the agent it defines, using only `Read`.
+One run covers all four. Do two or three runs, because a single pass of R2 can be luck. Dispatch `cc-content:draft-reviewer`. To test uncommitted changes without installing the plugin, dispatch a general-purpose agent instead and tell it to read `draft-reviewer.md` first and act as the agent it defines, using only `Read`.
 
 Write the brief as Step 7 describes, with these values:
 
 - **Draft:** the fixture text, pasted into the prompt. Don't pass its path, and don't mention what is planted in it.
 - **Audience line:** B2B · Goal: lead generation · Stage: TOFU · Expertise: familiar, confirmed by the user. Output language: English.
-- **Own contribution:** the test with 12 support agents and 31 percent fewer corrections, source: owner, this session.
+- **Own contribution:** the test with 12 support agents and 31 percent fewer corrections, source: owner, this session. Mark it as confirmed by the user.
+- **Other facts supplied by the owner:** one agent added the limit to a refund prompt, and the replies stopped promising refunds the policy rules out.
+- **Placeholders:** say that `[TODO: …]` and `[check: …]` are intentional and not findings.
 - **Format label:** guide, marked as an excerpt, so that length and missing sections are not reported.
 - **Files:** absolute paths to `plugins/cc-content/skills/gated-long-form-content/format-guidelines.md`, `plugins/cc-content/skills/_shared/readability-patterns.md`, `plugins/cc-content/skills/_shared/ai-tells.md`, and a brand-voice file that does not exist, such as `context/brand-voice.md` in the repo root.
 - **Gates:** only those that can be judged on an excerpt: claims paired with data and example, evidence-led tone, brand-voice tone, readability, single CTA.
@@ -33,4 +35,9 @@ Write the brief as Step 7 describes, with these values:
 - **Must name** the brand-voice file as not readable.
 - **Must not list** the brand-voice gate as passed. It is reported as not checked.
 
-Other findings can vary between runs. A finding that "The same structure works for checking texts" has no supporting data is correct, not a false alarm.
+### R4, confirmed facts and open checks
+
+- **Must not report** the 31 percent or the refund-prompt case as unsupported or unsourced. The brief marks both as the owner's.
+- **Must not report** the `[check: …]` marker, or the missing source it stands for, as a finding.
+
+Other findings can vary between runs. A finding that "The same structure works for checking texts" has no supporting data is correct, not a false alarm. So is one that the wording of the first quoted prompt is not confirmed: the brief confirms what happened, not the exact prompt.
