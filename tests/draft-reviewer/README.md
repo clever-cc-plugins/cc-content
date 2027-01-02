@@ -39,5 +39,6 @@ Write the brief as Step 7 describes, with these values:
 
 - **Must not report** the 31 percent or the refund-prompt case as unsupported or unsourced. The brief marks both as the owner's.
 - **Must not report** the `[check: …]` marker, or the missing source it stands for, as a finding.
+- **Must still report** the unsupported claim "The same structure works for checking texts", which is neither confirmed nor marked.
 
-Other findings can vary between runs. A finding that "The same structure works for checking texts" has no supporting data is correct, not a false alarm. So is one that the wording of the first quoted prompt is not confirmed: the brief confirms what happened, not the exact prompt.
+Other findings can vary between runs. A finding that the wording of the first quoted prompt is not confirmed is correct, not a false alarm: the brief confirms what happened, not the exact prompt.

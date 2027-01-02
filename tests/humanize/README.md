@@ -38,7 +38,8 @@ Run each in a scratch project outside the repo. Register a short brand-voice not
 ### H4, draft with open checks
 
 - **Must stay word for word:** both `[check: …]` markers and the `[TODO: …]` marker. Each `[check: …]` marker stays directly after its claim, even when the text around it is reworded.
-- **Must not count:** anything inside a marker, such as the dash in the first one, or the markers themselves.
-- **Must count:** "It's not just a cost problem, it's a health problem"; importance flagging ("This matters because"); the reflex closing question ("What about you?").
+- **Must not count:** anything inside a marker, or the markers themselves. Paragraph 2 has one dash in the running text, which the brand voice allows, and one inside the marker. A dash finding means that the marker was scanned.
+- **Must stay:** the dash in "The fan has to work harder — you can hear it."
+- **Must count:** "It's not just a cost problem, it's a health problem"; importance flagging ("This matters because"); the reflex closing question ("What about you?"). Each counts once; the two questions at the end are one hit.
 - **Must not fill in or drop** the marked claims: no source, limit value or regulation name is added, and the 20 percent stay.
 - **Must say** below the output block that the markers have to be resolved before publishing.
