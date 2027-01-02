@@ -8,14 +8,14 @@
 
 ## Dry-Run Scenarios
 
-One run covers all three. Dispatch `cc-content:draft-reviewer`. To test uncommitted changes without installing the plugin, dispatch a general-purpose agent instead and tell it to read `draft-reviewer.md` first and act as the agent it defines, using only `Read`.
+One run covers all three. Do two or three runs, because a single pass of R2 can be luck. Dispatch `cc-content:draft-reviewer`. To test uncommitted changes without installing the plugin, dispatch a general-purpose agent instead and tell it to read `draft-reviewer.md` first and act as the agent it defines, using only `Read`.
 
 Write the brief as Step 7 describes, with these values:
 
 - **Draft:** the fixture text, pasted into the prompt. Don't pass its path, and don't mention what is planted in it.
 - **Audience line:** B2B · Goal: lead generation · Stage: TOFU · Expertise: familiar, confirmed by the user. Output language: English.
 - **Format label:** guide, marked as an excerpt, so that length and missing sections are not reported.
-- **Files:** absolute paths to `format-guidelines.md`, `readability-patterns.md`, and a brand-voice file that does not exist, such as `<repo>/context/brand-voice.md`.
+- **Files:** absolute paths to `plugins/cc-content/skills/gated-long-form-content/format-guidelines.md`, `plugins/cc-content/skills/_shared/readability-patterns.md`, `plugins/cc-content/skills/_shared/ai-tells.md`, and a brand-voice file that does not exist, such as `context/brand-voice.md` in the repo root.
 - **Gates:** only those that can be judged on an excerpt: claims paired with data and example, evidence-led tone, brand-voice tone, readability, single CTA.
 
 ### R1, legitimate example prompt

@@ -24,12 +24,15 @@ for (const agent of ["format-drafter", "draft-reviewer"]) {
   });
 }
 
-for (const skill of ["atomize", "gated-long-form-content"]) {
-  test(`${skill} dispatches only agents this plugin ships`, () => {
+for (const [skill, agent] of [
+  ["atomize", "format-drafter"],
+  ["gated-long-form-content", "draft-reviewer"],
+]) {
+  test(`${skill} dispatches only ${agent}`, () => {
     const types = [...read(`skills/${skill}/SKILL.md`).matchAll(/subagent_type: "([^"]+)"/g)].map((m) => m[1]);
     assert.ok(types.length > 0, `no subagent_type found in ${skill}`);
-    const shipped = agents.map(({ name }) => `cc-content:${name}`);
-    for (const type of types) assert.ok(shipped.includes(type), `${type} is not shipped by the plugin`);
+    for (const type of types) assert.equal(type, `cc-content:${agent}`);
+    assert.ok(agents.some(({ name }) => name === agent), `${agent} is not shipped by the plugin`);
   });
 
   // Without `Agent` the dispatch can fail and the skill falls back to working without the agent.
