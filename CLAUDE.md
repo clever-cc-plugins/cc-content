@@ -54,7 +54,7 @@ Skills live in `plugins/cc-content/skills/`, one subdirectory per skill containi
 
 ## Tests
 
-Run `node --test tests/brand-voice/` from the repo root (Node 18+, no dependencies). See `tests/brand-voice/README.md` for the dry-run scenarios. Run `bash tests/stamp-shared-files/test.sh` to test the pre-commit date stamping. Run `node --test tests/ai-tells/` after editing `_shared/ai-tells.md` (checks the catalog's table format, allowed values, and source keys). Run `node --test tests/agents/*.test.mjs` after editing an agent or its dispatch in `atomize` or `gated-long-form-content` (checks the `tools` allowlists and the dispatched agent name). After changing `humanize/SKILL.md` or the counting rules in `_shared/ai-tells.md`, re-run the dry-run scenarios in `tests/humanize/README.md`.
+Run `node --test tests/brand-voice/` from the repo root (Node 18+, no dependencies). See `tests/brand-voice/README.md` for the dry-run scenarios. Run `bash tests/stamp-shared-files/test.sh` to test the pre-commit date stamping. Run `node --test tests/ai-tells/` after editing `_shared/ai-tells.md` (checks the catalog's table format, allowed values, and source keys). Run `node --test tests/agents/*.test.mjs` after editing an agent or its dispatch in `atomize` or `gated-long-form-content` (checks the `tools` allowlists and the dispatched agent name). After changing `draft-reviewer.md` or its review brief in `gated-long-form-content`, re-run the dry-run scenarios in `tests/draft-reviewer/README.md`. After changing `humanize/SKILL.md` or the counting rules in `_shared/ai-tells.md`, re-run the dry-run scenarios in `tests/humanize/README.md`.
 
 ## Don't
 
