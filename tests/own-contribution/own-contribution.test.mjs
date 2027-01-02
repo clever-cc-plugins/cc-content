@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 const skillsDir = new URL("../../plugins/cc-content/skills/", import.meta.url);
 const read = (path) => readFileSync(new URL(path, skillsDir), "utf8");
@@ -72,4 +72,26 @@ test("findings from the first dry runs stay fixed", () => {
   assert.match(refresh, /cover every content section/);
   assert.match(refresh, /leave out the part about the top results/);
   assert.match(read("gated-long-form-content/SKILL.md"), /only in the form the owner approved for publishing/);
+});
+
+test("findings from the branch review stay fixed", () => {
+  const shared = read("_shared/own-contribution.md");
+  assert.match(shared, /change tables and stored learnings/);
+  assert.match(shared, /Don't warn again/);
+  const blog = read("blog-article/SKILL.md");
+  assert.match(blog, /in the same message as the ways out/);
+  const refresh = read("content-refresh/SKILL.md");
+  assert.match(refresh, /No claim lacks support from .*what the owner said in this session/);
+  assert.match(refresh, /the opening also becomes `expand`/);
+  assert.match(refresh, /stays interchangeable by your choice/);
+  assert.match(refresh, /only present the owner's company or offer/);
+  const gated = read("gated-long-form-content/SKILL.md");
+  assert.match(gated, /If the recommendation is to publish ungated, .*closing line/);
+  assert.match(read("gated-long-form-content/format-guidelines.md"), /- \[ \] If gating is recommended: form-field count/);
+});
+
+test("every shared file the three skills load exists", () => {
+  for (const skill of ["blog-article", "gated-long-form-content", "content-refresh"])
+    for (const [, file] of read(`${skill}/SKILL.md`).matchAll(/\.\.\/\\?_shared\/([\w-]+\.md)/g))
+      assert.ok(existsSync(new URL(`_shared/${file}`, skillsDir)), `${skill}: ${file}`);
 });

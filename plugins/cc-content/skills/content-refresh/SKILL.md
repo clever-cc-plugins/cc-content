@@ -80,14 +80,14 @@ If the comparison shows that most results serve a different intent than the page
 **Page verdict.** For a blog article, first judge the page as a whole, with a one-line reason. `../_shared/own-contribution.md` → What counts is the yardstick:
 
 - `distinct` — at least one passage holds something that counts as an own contribution. A quoted source or a general claim is not one.
-- `interchangeable` — no passage does, and the compared results together cover every content section of the page (introduction, conclusion and call to action don't count).
+- `interchangeable` — no passage does, and the compared results together cover every content section of the page (the introduction, the conclusion, the call to action and sections that only present the owner's company or offer don't count).
 - `not checked` — the comparison in Step 4 was skipped, or the page is a landing page. Name the reason, add for a blog article whether you see an own contribution on it, and go on to the sections.
 
 If no passage holds an own contribution but the results leave at least one content section uncovered, the verdict is `distinct`; name those sections as the reason.
 
 For an `interchangeable` page, updating facts won't make it stand out. Say so, show its clicks and position if the opportunities list has them, and ask which way to go:
 
-1. **Add an own contribution:** collect it per `../_shared/own-contribution.md` → Collecting it. It enters the section audit below as `expand` or `new section`, with the contribution as its source, and is used per that file's Using it section. If nothing comes, offer the other options here instead of the file's own ways out.
+1. **Add an own contribution:** collect it per `../_shared/own-contribution.md` → Collecting it. It enters the section audit below as `expand` or `new section`, with the contribution as its source, and is used per that file's Using it section; the opening also becomes `expand`, because the contribution appears there. If nothing comes, offer the other options here instead of the file's own ways out.
 2. **Merge it into another page** of the site. Name a target only if the keyword map, the page's links or the own-site results in Step 4 show one; otherwise ask for it.
 3. **Remove the page.** Without traffic data, say that its value is unknown and don't recommend removal.
 4. **Refresh it as is.**
@@ -104,7 +104,7 @@ The owner decides. Options 2 and 3 end this skill: change no other page and set 
 
 Also check: the title tag, H1 and meta description (only change them for a reason, see Step 6), internal links to pages that no longer exist, and the call to action against the page's goal. If the CTA changes, it changes in every instance of the CTA on the page: each section holding one becomes `update` (CTA only), so the page never shows two competing CTAs. For a landing page, audit the form and consent wording against the privacy and consent rules in `../landing-page/format-guidelines.md`: flag each problem in the audit (e.g. a pre-ticked or bundled marketing consent) and ask the owner for the legal wording; never write consent text yourself.
 
-Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why (if the comparison was skipped, leave out the part about the top results), and stop: no rewrite and no date change.
+Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why (if the comparison was skipped, leave out the part about the top results), and stop: no rewrite and no date change. If the owner chose to refresh an `interchangeable` page as is and nothing needs a change, stop the same way with "The facts are current; the page stays interchangeable by your choice."
 
 ## Step 6: Rewrite
 
@@ -124,7 +124,7 @@ Check before showing:
 
 - No `keep` section was reworded.
 - Every change has a reason and a source in the change table.
-- No claim lacks support from the page, the loaded context or a primary source cited in the page text.
+- No claim lacks support from the page, the loaded context, what the owner said in this session, or a primary source cited in the page text.
 - When a keyword target applies, the primary keyword is in the title tag and the H1. Landing pages follow `landing-page`'s message-match rule: when the H1 matches an ad, the keyword may sit in the subheadline and the title tag instead, and an ad-matched H1 is not rewritten for the keyword.
 - No date was changed without a substance change.
 - No wording was copied from a result.
@@ -148,7 +148,7 @@ Changes
 Open checks: <every [check: …] in the text, or "none">
 Last-updated date: <suggested new date, or "leave as is">
 SERP comparison: <source, retrieval date>   (or: comparison was skipped — <reason>)
-Page verdict: <distinct | interchangeable | not checked> — <reason>
+Page verdict: <distinct | interchangeable before this refresh | not checked> — <reason>
 Own contribution: <one line> — <source>   (only for an interchangeable page; or: none (owner's choice))
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>

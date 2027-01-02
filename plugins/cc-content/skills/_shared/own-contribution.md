@@ -19,7 +19,7 @@ What doesn't count: quoting or citing others, a summary of known facts, general 
 1. **Look first.** Search the briefing, the conversation and the loaded context files for material that counts and fits the topic. Show each find with its source and ask whether to use it.
 2. **Ask one question,** in the user's language and in the same message as the finds: "What do you know about this that isn't already everywhere? For example a number from a project, a mistake you made, or an opinion others would dispute." If the briefing already names a contribution, confirm that one instead of asking.
 3. **Vague answer:** ask one follow-up for the concrete case, number or reason. If the answer stays vague, treat it as no contribution and go to "If nothing comes". Don't ask a third time.
-4. **Confidential material:** if the contribution names a customer or a person, or holds internal figures, ask whether it may be published and in what form (named, anonymized, rounded), unless the source already says so. Each detail needs its own yes, including hints that give a customer away, such as industry or place. Whatever isn't cleared stays out of the draft and out of the report line.
+4. **Confidential material:** if the contribution names a customer or a person, or holds internal figures, ask whether it may be published and in what form (named, anonymized, rounded), unless the source already says so. Each detail needs its own yes, including hints that give a customer away, such as industry or place. Whatever isn't cleared stays out of everything the skill outputs or saves: the draft, the report line, change tables and stored learnings.
 
 ## If nothing comes
 

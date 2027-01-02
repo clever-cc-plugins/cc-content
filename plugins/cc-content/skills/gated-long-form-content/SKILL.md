@@ -146,8 +146,8 @@ Produce a complete whitepaper/guide/ebook that:
 - Matches length to the format label and audience per the Layer 1 length table —
   no padding to hit a word count
 - States an explicit, justified gating recommendation per the "Gating Decision"
-  section of `format-guidelines.md`, including a recommended form-field count; without
-  an own contribution, the recommendation is to publish ungated
+  section of `format-guidelines.md`, including a recommended form-field count if gating
+  is recommended; without an own contribution, the recommendation is to publish ungated
 
 Include a `[TODO: ...]` placeholder for any format-specific mandatory elements — for
 example, a required word count, mandatory legal/compliance sections, or a specific
@@ -165,7 +165,7 @@ Then have the draft checked by a **fresh agent**. You know what you meant to wri
 - `run_in_background: false`
 - `description`: `"Review <format label> draft"`
 - `prompt`: a **self-contained** brief (the agent has no access to this conversation) containing:
-  1. The complete draft, verbatim, including `[TODO: ...]` placeholders, the gating recommendation, and the form-field count. State that placeholders are intentional and not findings.
+  1. The complete draft, verbatim, including `[TODO: ...]` placeholders, the gating recommendation, and the form-field count (if gating is recommended). State that placeholders are intentional and not findings.
   2. The format label, the draft's word count, the output language, the audience line from Step 3, and the own contribution from Step 4 with its source, only in the form the owner approved for publishing (or that the owner chose to continue without one), all marked as confirmed by the user.
   3. File paths for the agent to `Read` itself: `format-guidelines.md` from this skill's folder, `../_shared/readability-patterns.md`, `../_shared/ai-tells.md`, every context file loaded in Step 1, and the campaign briefing from Step 2 if there is one. Resolve `${CLAUDE_SKILL_DIR}` first (e.g. run `echo "$CLAUDE_SKILL_DIR"`) and pass absolute paths; the agent can't expand it.
   4. The read-scope constraint: read **only** the files listed.
@@ -207,4 +207,4 @@ This step has two phases:
 **Explicit feedback.** Ask whether the output met expectations.
 
 - If the user provides a correction or states a standing preference, record it per the protocol's **Writing** section, with source `corrected` for a correction and `stated` for a preference.
-- Then follow the protocol's **Confirming** section. Then deliver a closing line: "✓ Draft ready. Move it into your design template for layout, then route it through legal/compliance review (if applicable) before publishing behind the gate." If `/cc-visuals:text-graphics` is in your list of available skills, add one line in the user's language: "Save the draft as a file, and `/cc-visuals:text-graphics` can draw graphics for it in your project's design." Then exit.
+- Then follow the protocol's **Confirming** section. Then deliver a closing line: "✓ Draft ready. Move it into your design template for layout, then route it through legal/compliance review (if applicable) before publishing behind the gate." If the recommendation is to publish ungated, end that closing line with "before publishing." instead. If `/cc-visuals:text-graphics` is in your list of available skills, add one line in the user's language: "Save the draft as a file, and `/cc-visuals:text-graphics` can draw graphics for it in your project's design." Then exit.

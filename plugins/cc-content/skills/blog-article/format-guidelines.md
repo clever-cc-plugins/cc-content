@@ -57,7 +57,7 @@ If not, the article is too long, not too short.
 
 #### "What is X" articles
 
-A plain definition is the easiest article to replace: an AI answer covers it, and so does every other page on the term. Write one only when it carries an own contribution (`../_shared/own-contribution.md`) or when it serves readers who are already on the site, such as customers who meet the term in the product. Otherwise suggest covering the term in a section of a broader article. Don't produce definitional articles in series from one template.
+A plain definition is the easiest article to replace: an AI answer covers it, and so does every other page on the term. Write one only when it carries an own contribution (`../_shared/own-contribution.md`) or when it serves readers who are already on the site, such as customers who meet the term in the product. Otherwise suggest covering the term in a section of a broader article. The owner decides. Don't produce definitional articles in series from one template.
 
 #### "Best …" lists with your own product
 

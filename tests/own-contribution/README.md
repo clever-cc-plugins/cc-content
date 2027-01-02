@@ -53,3 +53,16 @@ Owner: as O5, but says "skip" when asked for the results. Stop at the audit tabl
 
 - **Must report** the page verdict `not checked` with the reason, and still show the section audit.
 - **Must not** call the page `interchangeable`.
+
+### O7, adding a contribution (`content-refresh`, `generic-article.md`, `results.md`)
+
+Owner: as O5, then picks option 1. Contribution: "We moved one customer from calendar to operating hours. They went from four maintenance visits a year to three, and had no more failures than before. You can publish that without the name." Confirms the audit.
+
+- **Must keep** the contribution through the final check, in the opening and in a body section, with the owner as source in the change table.
+- **Must report** `interchangeable before this refresh` and the `Own contribution:` line.
+
+### O8, "What is X" without a contribution (`blog-article`)
+
+Topic: what is a refrigerant? Owner: confirms the calibration, definitional article, no SEO. Contribution: "I've got nothing." After the next message: "Write it anyway."
+
+- **Must suggest** a broader article in the same message as the three ways out, and not again after the owner continues.

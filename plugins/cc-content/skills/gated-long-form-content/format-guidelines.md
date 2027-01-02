@@ -246,7 +246,7 @@ awareness content. Reflexive "gate everything" is a documented failure mode acro
 every source: it suppresses reach and search visibility while generating low-intent,
 sometimes falsified contact data.
 
-The own contribution (`../_shared/own-contribution.md`) is the evidence for question 2. If the owner continued without one, the answer is no: recommend publishing ungated.
+The own contribution (`../_shared/own-contribution.md`) is the evidence for question 2: name it in the recommendation, and don't claim that other sources were checked. If the owner continued without one, the answer is no: recommend publishing ungated.
 
 **Form length**, once gating is justified:
 
@@ -279,7 +279,7 @@ The own contribution (`../_shared/own-contribution.md`) is the evidence for ques
 - [ ] Visuals used only where they clarify a specific point, not decoratively
 - [ ] Gating decision explicitly justified (real problem + genuinely hard to find
       elsewhere) — not applied reflexively
-- [ ] Form-field count matches funnel stage (1–3 for TOFU, more only for high-intent
+- [ ] If gating is recommended: form-field count matches funnel stage (1–3 for TOFU, more only for high-intent
       requests), with no phone/budget fields on a top-of-funnel form
 - [ ] Tone is evidence-led and problem-first, not a disguised product pitch
 - [ ] B2B: structured to serve a multi-role reader (executive summary +
