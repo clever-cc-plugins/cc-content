@@ -36,3 +36,18 @@ test("blog guidelines gate the contribution and cover the two risky types", () =
   assert.match(text, /^#### "What is X" articles$/m);
   assert.match(text, /^#### "Best …" lists with your own product$/m);
 });
+
+test("gated content collects the contribution, briefs the reviewer and reports it", () => {
+  const text = read("gated-long-form-content/SKILL.md");
+  const step4 = text.slice(text.indexOf("## Step 4"), text.indexOf("## Step 5"));
+  assert.match(step4, /own-contribution\.md/);
+  assert.match(text, /^  2\. .*own contribution/im);
+  assert.match(text, /^Own contribution: /m);
+});
+
+test("gating decision uses the contribution", () => {
+  const text = read("gated-long-form-content/format-guidelines.md");
+  const gating = text.slice(text.indexOf("## Gating Decision"), text.indexOf("## Quality Checklist"));
+  assert.match(gating, /own contribution/i);
+  assert.match(text, /- \[ \] .*own contribution/i);
+});

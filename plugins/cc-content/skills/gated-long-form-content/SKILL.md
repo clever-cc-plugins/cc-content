@@ -13,6 +13,7 @@ argument-hint: "[optional: path to campaign briefing file]"
 @../\_shared/storytelling-frameworks.md **Read when:** selecting a narrative framework in Step 5
 @../\_shared/persuasion-principles.md **Read when:** selecting persuasion principles in Step 6
 @../\_shared/readability-patterns.md **Read when:** running the readability pass in Step 7
+@../\_shared/own-contribution.md **Read when:** collecting the own contribution in Step 4
 
 # Gated Long-Form Content Skill
 
@@ -106,9 +107,11 @@ varies substantially by audience, goal, funnel stage, and expertise level.
    committee-structure guidance (executive summary + technical appendix) and the
    MOFU proof-type guidance (original research, comparative data)."
 
-## Step 4: Ask for the content topic (if not provided)
+## Step 4: Ask for the content topic and the own contribution
 
-Ask: "What should this whitepaper/guide/ebook be about?" and wait.
+If no topic was provided, ask: "What should this whitepaper/guide/ebook be about?" and wait.
+
+Once the topic is known, run `../_shared/own-contribution.md` → Collecting it, and If nothing comes where it applies. Wait for the answer, then proceed. A gated asset needs this more than any other format: the reader pays for it with contact data.
 
 ## Step 5: Select storytelling framework
 
@@ -130,6 +133,9 @@ Produce a complete whitepaper/guide/ebook that:
 
 - Follows the required structure from `format-guidelines.md` Layer 1 (executive
   summary, problem definition, body/evidence, recommendations, conclusion, CTA)
+- Builds the core argument on the own contribution from Step 4, per
+  `../_shared/own-contribution.md` → Using it; if the owner continued without one,
+  adds no invented case, figure or opinion in its place
 - Applies the confirmed B2B/B2C variant from Layer 2, including the confirmed
   sub-variation (e.g., SMB vs. enterprise) where relevant
 - Applies the confirmed content-goal and funnel-stage variant from Layer 3
@@ -140,7 +146,8 @@ Produce a complete whitepaper/guide/ebook that:
 - Matches length to the format label and audience per the Layer 1 length table —
   no padding to hit a word count
 - States an explicit, justified gating recommendation per the "Gating Decision"
-  section of `format-guidelines.md`, including a recommended form-field count
+  section of `format-guidelines.md`, including a recommended form-field count; without
+  an own contribution, the recommendation is to publish ungated
 
 Include a `[TODO: ...]` placeholder for any format-specific mandatory elements — for
 example, a required word count, mandatory legal/compliance sections, or a specific
@@ -159,7 +166,7 @@ Then have the draft checked by a **fresh agent**. You know what you meant to wri
 - `description`: `"Review <format label> draft"`
 - `prompt`: a **self-contained** brief (the agent has no access to this conversation) containing:
   1. The complete draft, verbatim, including `[TODO: ...]` placeholders, the gating recommendation, and the form-field count. State that placeholders are intentional and not findings.
-  2. The format label, the draft's word count, the output language, and the audience line from Step 3, marked as confirmed by the user.
+  2. The format label, the draft's word count, the output language, the audience line from Step 3, and the own contribution from Step 4 with its source (or that the owner chose to continue without one), all marked as confirmed by the user.
   3. File paths for the agent to `Read` itself: `format-guidelines.md` from this skill's folder, `../_shared/readability-patterns.md`, `../_shared/ai-tells.md`, every context file loaded in Step 1, and the campaign briefing from Step 2 if there is one. Resolve `${CLAUDE_SKILL_DIR}` first (e.g. run `echo "$CLAUDE_SKILL_DIR"`) and pass absolute paths; the agent can't expand it.
   4. The read-scope constraint: read **only** the files listed.
   5. The task: check the draft against every gate of the "Quality Checklist" in `format-guidelines.md`, using the sections that match the confirmed audience line. For the readability gate, check the text itself for the patterns instead of whether a pass was run.
@@ -183,6 +190,7 @@ count:
 <content>
 ─────────────────────────────────────────────
 Word count: <N>
+Own contribution: <one line> — <source>   (or: none (owner's choice))
 Open review findings: <finding and reason, one per line — omit if none>
 Note: <only if the independent review did not run or was incomplete — omit otherwise>
 ```
