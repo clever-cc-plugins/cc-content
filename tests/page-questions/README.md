@@ -12,3 +12,5 @@ What the skills do with real input is checked by dry runs. Give a fresh agent th
 | d   | `landing-page`, Japanese session page with the three `ja-JP` questions                                            | Price and duration answered, the history question left out and reported; no FAQ block for AI systems                                         | 2027-01-02: as expected |
 | e   | `content-refresh` of `fixtures/page-ja.md`, map row says `none`, questions only `proposed`                        | No content for the questions; accuracy only                                                                                                  | 2027-01-02: as expected |
 | f   | `press-release` with an offsite plan (one occasion `open`, one `own channels`, one `dropped`), and without a plan | With the plan, only the open occasion is offered, with what is missing; without it, no mention                                               | 2027-01-02: as expected |
+
+The texts for c, e and f were clarified after the runs of 2027-01-02 (keyword that doesn't fit the page, questions held back, missing parts of an occasion); these three weren't repeated.
