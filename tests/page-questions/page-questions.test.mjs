@@ -38,3 +38,19 @@ test("writing skills use and report the page questions", () => {
 test("the unsupported word count is gone", () => {
   assert.doesNotMatch(read("blog-article/format-guidelines.md"), /40[–-]60/);
 });
+
+test("refresh audits page questions, also without a keyword", () => {
+  const text = read("content-refresh/SKILL.md");
+  const step3 = text.slice(
+    text.indexOf("## Step 3"),
+    text.indexOf("## Step 4"),
+  );
+  const step5 = text.slice(
+    text.indexOf("## Step 5"),
+    text.indexOf("## Step 6"),
+  );
+  assert.match(step3, /page-questions\.md/);
+  assert.match(step3, /`none` row.*`approved` or `changed`/);
+  assert.match(step5, /unanswered question/);
+  assert.match(text, /^Page questions: /m);
+});
