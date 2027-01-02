@@ -51,3 +51,15 @@ test("gating decision uses the contribution", () => {
   assert.match(gating, /own contribution/i);
   assert.match(text, /- \[ \] .*own contribution/i);
 });
+
+test("content-refresh judges the page before its sections", () => {
+  const text = read("content-refresh/SKILL.md");
+  const step5 = text.slice(text.indexOf("## Step 5"), text.indexOf("## Step 6"));
+  const page = step5.indexOf("**Page verdict.**");
+  assert.ok(page > 0 && page < step5.indexOf("Give every section"));
+  for (const v of ["`distinct`", "`interchangeable`", "`not checked`"]) assert.ok(step5.includes(v));
+  assert.match(step5, /own-contribution\.md/);
+  assert.match(step5, /don't recommend removal/);
+  assert.match(step5, /not `interchangeable`/);
+  assert.match(text, /^Page verdict: /m);
+});
