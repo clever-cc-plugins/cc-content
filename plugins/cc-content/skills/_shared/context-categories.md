@@ -125,6 +125,16 @@ format", "LinkedIn post policy".
 
 ---
 
+### Page questions and offsite plan
+
+**What it typically covers:** The questions each page should answer, per market, with their approval state; how AI answers name the organization; and a plan for real mentions elsewhere, with sources and occasions. The registered Markdown file explains the findings and points to the CSVs. Web-page skills take the page's questions from the question set (see `page-questions.md` in this folder); `press-release` can take an occasion from the plan.
+
+**Signals in summaries:** "AI visibility", "questions per page", "question set", "offsite plan", "occasions for real mentions".
+
+**Typical file names in target projects:** `ai-visibility.md` with `ai-visibility-questions.csv` and `ai-visibility-checks.csv` (written by cc-concept's `ai-visibility`).
+
+---
+
 ### Reference materials
 
 **What it typically covers:** Books, research, or external sources that inform the content
