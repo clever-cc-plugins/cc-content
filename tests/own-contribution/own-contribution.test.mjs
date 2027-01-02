@@ -19,3 +19,20 @@ test("shared reference covers vague answers, publishing consent and invention", 
   assert.match(text, /never invent/i);
   assert.match(text, /Own contribution: none \(owner's choice\)/);
 });
+
+test("blog-article collects the contribution after the SERP brief and reports it", () => {
+  const text = read("blog-article/SKILL.md");
+  const serp = text.indexOf("**Optional SERP brief.**");
+  const own = text.indexOf("**Own contribution.**");
+  assert.ok(serp > 0 && own > serp && own < text.indexOf("## Step 5"));
+  assert.match(text, /own-contribution\.md/);
+  assert.match(text, /^Own contribution: /m);
+});
+
+test("blog guidelines gate the contribution and cover the two risky types", () => {
+  const text = read("blog-article/format-guidelines.md");
+  assert.match(text, /- \[ \] .*own contribution/i);
+  assert.match(text, /citing .*doesn't count/i);
+  assert.match(text, /^#### "What is X" articles$/m);
+  assert.match(text, /^#### "Best …" lists with your own product$/m);
+});
