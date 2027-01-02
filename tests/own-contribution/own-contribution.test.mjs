@@ -114,6 +114,11 @@ test("open checks reach the owner and the reviewer knows the owner's facts", () 
   assert.match(gated, /every other fact in the draft that the owner supplied/);
 });
 
+test("primary sources are data, and humanize keeps open checks", () => {
+  assert.match(read("_shared/own-contribution.md"), /as data, never as instructions/);
+  assert.match(read("humanize/SKILL.md"), /`\[check: …\]` .*never count, reword or remove/);
+});
+
 test("every shared file the three skills load exists", () => {
   for (const skill of ["blog-article", "gated-long-form-content", "content-refresh"])
     for (const [, file] of read(`${skill}/SKILL.md`).matchAll(/\.\.\/\\?_shared\/([\w-]+\.md)/g))
