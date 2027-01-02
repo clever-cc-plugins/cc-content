@@ -9,6 +9,7 @@ argument-hint: "[URL, file path, or pasted page text]"
 @../\_shared/serp-comparison.md **Read when:** running the comparison in Step 4
 @../\_shared/keyword-targets.md **Read when:** finding the page's keyword target in Step 3
 @../\_shared/readability-patterns.md **Read when:** running the readability pass in Step 6
+@../\_shared/own-contribution.md **Read when:** judging a blog article as a whole in Step 5, and before writing new passages in Step 6
 
 # Content Refresh Skill
 
@@ -76,7 +77,24 @@ If the comparison shows that most results serve a different intent than the page
 
 ## Step 5: Audit the page
 
-Give every section exactly one verdict, with a one-line reason and its source (result numbers from the comparison, a context file, or the page itself):
+**Page verdict.** For a blog article, first judge the page as a whole, with a one-line reason. `../_shared/own-contribution.md` → What counts is the yardstick:
+
+- `distinct` — at least one passage holds something that counts as an own contribution. A quoted source or a general claim is not one.
+- `interchangeable` — no passage does, and the compared results together cover every content section of the page (the introduction, the conclusion, the call to action and sections that only present the owner's company or offer don't count).
+- `not checked` — the comparison in Step 4 was skipped, or the page is a landing page. Name the reason, add for a blog article whether you see an own contribution on it, and go on to the sections.
+
+If no passage holds an own contribution but the results leave at least one content section uncovered, the verdict is `distinct`; name those sections as the reason.
+
+For an `interchangeable` page, updating facts won't make it stand out. Say so, show its clicks and position if the opportunities list has them, and ask which way to go:
+
+1. **Add an own contribution:** collect it per `../_shared/own-contribution.md` → Collecting it. It enters the section audit below as `expand` or `new section`, with the contribution as its source, and is used per that file's Using it section; the opening also becomes `expand`, because the contribution appears there. If nothing comes, offer the other options here instead of the file's own ways out.
+2. **Merge it into another page** of the site. Name a target only if the keyword map, the page's links or the own-site results in Step 4 show one; otherwise ask for it.
+3. **Remove the page.** Without traffic data, say that its value is unknown and don't recommend removal.
+4. **Refresh it as is.**
+
+The owner decides. Options 2 and 3 end this skill: change no other page and set no redirect, but name the redirect (and the keyword map row, if there is one) as the next step. With option 4, don't raise the point again.
+
+**Section audit.** Give every section exactly one verdict, with a one-line reason and its source (result numbers from the comparison, a context file, or the page itself):
 
 - `keep` — still accurate and complete for this keyword and audience.
 - `update` — outdated facts, figures, versions, prices, screenshots described in text, broken or old references.
@@ -86,7 +104,7 @@ Give every section exactly one verdict, with a one-line reason and its source (r
 
 Also check: the title tag, H1 and meta description (only change them for a reason, see Step 6), internal links to pages that no longer exist, and the call to action against the page's goal. If the CTA changes, it changes in every instance of the CTA on the page: each section holding one becomes `update` (CTA only), so the page never shows two competing CTAs. For a landing page, audit the form and consent wording against the privacy and consent rules in `../landing-page/format-guidelines.md`: flag each problem in the audit (e.g. a pre-ticked or bundled marketing consent) and ask the owner for the legal wording; never write consent text yourself.
 
-Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why, and stop: no rewrite and no date change.
+Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why (if the comparison was skipped, leave out the part about the top results), and stop: no rewrite and no date change. If the owner chose to refresh an `interchangeable` page as is and nothing needs a change, stop the same way with "The facts are current; the page stays interchangeable by your choice."
 
 ## Step 6: Rewrite
 
@@ -95,6 +113,7 @@ Rewrite only the sections marked `update`, `expand` or `new section`, and remove
 - Follow the format guidelines of the page type: `../blog-article/format-guidelines.md` or `../landing-page/format-guidelines.md`, plus any format-specific rules from context.
 - Write in the brand voice from Step 1, in the page's language.
 - Use the comparison for what to cover, never for wording: don't copy text, structure or unique claims from results.
+- New or expanded passages may explain undisputed basics from general knowledge, per `../_shared/own-contribution.md` → Facts from elsewhere; everything specific needs a source or a marker.
 - A fact that needs a current figure or date the context doesn't hold is written as `[check: what to verify]`, never invented. A figure seen in a result is used only when that result names its primary source (a study, an official statistic); then cite the primary source in the page text. A result's own data (its survey, its customer numbers) is never used.
 - Run the readability pass from `../_shared/readability-patterns.md` on the rewritten parts only.
 - **Title tag, H1 and meta description:** change them only when the audit gives a reason (an outdated year, a mismatch with the searchers' intent, a CTR gap from the opportunities list). Keep the primary keyword per `../_shared/keyword-targets.md` → Placement. An approved title/meta suggestion from the opportunities list is used as is.
@@ -106,7 +125,7 @@ Check before showing:
 
 - No `keep` section was reworded.
 - Every change has a reason and a source in the change table.
-- No claim lacks support from the page, the loaded context or a primary source cited in the page text.
+- No claim lacks support from the page, the loaded context, what the owner said in this session, or a primary source cited in the page text, unless it is an undisputed basic or carries a `[check: …]` marker.
 - When a keyword target applies, the primary keyword is in the title tag and the H1. Landing pages follow `landing-page`'s message-match rule: when the H1 matches an ad, the keyword may sit in the subheadline and the title tag instead, and an ad-matched H1 is not rewritten for the keyword.
 - No date was changed without a substance change.
 - No wording was copied from a result.
@@ -130,6 +149,8 @@ Changes
 Open checks: <every [check: …] in the text, or "none">
 Last-updated date: <suggested new date, or "leave as is">
 SERP comparison: <source, retrieval date>   (or: comparison was skipped — <reason>)
+Page verdict: <distinct | interchangeable before this refresh | not checked> — <reason>
+Own contribution: <one line> — <source>   (only for an interchangeable page; or: none (owner's choice))
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 ─────────────────────────────────────────────

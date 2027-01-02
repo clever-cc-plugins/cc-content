@@ -1,6 +1,6 @@
 # Gated Long-Form Content Format Guidelines
 
-_Last updated: 2026-08-06_
+_Last updated: 2027-01-02_
 
 Format-scope rules for the gated-long-form-content skill — whitepapers, guides,
 ebooks, and comparable gated lead-generation assets. These apply to every asset
@@ -246,6 +246,8 @@ awareness content. Reflexive "gate everything" is a documented failure mode acro
 every source: it suppresses reach and search visibility while generating low-intent,
 sometimes falsified contact data.
 
+The own contribution (`../_shared/own-contribution.md`) is the evidence for question 2: name it in the recommendation, and don't claim that other sources were checked. If the owner continued without one, the answer is no: recommend publishing ungated.
+
 **Form length**, once gating is justified:
 
 - Top-of-funnel downloads: 1–3 fields (name, email, optionally company)
@@ -273,10 +275,12 @@ sometimes falsified contact data.
       document
 - [ ] Every major claim is paired with both a data point and an illustrative
       case/example where the source material supports it
+- [ ] The own contribution carries the core argument and appears in the executive summary and at least one body section, or the output reports `none (owner's choice)` and recommends publishing ungated
+- [ ] Every figure, date, name, quote, study or legal statement comes from the briefing, the context, the owner or a source cited in the text, or carries a `[check: …]` marker
 - [ ] Visuals used only where they clarify a specific point, not decoratively
 - [ ] Gating decision explicitly justified (real problem + genuinely hard to find
       elsewhere) — not applied reflexively
-- [ ] Form-field count matches funnel stage (1–3 for TOFU, more only for high-intent
+- [ ] If gating is recommended: form-field count matches funnel stage (1–3 for TOFU, more only for high-intent
       requests), with no phone/budget fields on a top-of-funnel form
 - [ ] Tone is evidence-led and problem-first, not a disguised product pitch
 - [ ] B2B: structured to serve a multi-role reader (executive summary +

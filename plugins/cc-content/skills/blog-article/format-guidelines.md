@@ -1,6 +1,6 @@
 # Blog Article Format Guidelines
 
-_Last updated: 2026-11-22_
+_Last updated: 2027-01-02_
 
 Format-scope rules for the `blog-article` skill. These rules are language-
 and industry-neutral: they describe **structure, calibration, and persuasion architecture**,
@@ -54,6 +54,14 @@ Two facts the literature supports unambiguously:
 
 When in doubt, ask: _can every sentence in this draft survive a "so what?" challenge?_
 If not, the article is too long, not too short.
+
+#### "What is X" articles
+
+A plain definition is the easiest article to replace: an AI answer covers it, and so does every other page on the term. Write one only when it carries an own contribution (`../_shared/own-contribution.md`) or when it serves readers who are already on the site, such as customers who meet the term in the product. Otherwise suggest covering the term in a section of a broader article. The owner decides. Don't produce definitional articles in series from one template.
+
+#### "Best …" lists with your own product
+
+A list that ranks the owner's product above its competitors without evidence reads as advertising, and search engines have devalued such lists. When the own product is on the list: say that it is yours, state the selection criteria, name at least one case where another option fits better, and don't rank it first without a test the reader can follow. If that isn't possible, write a direct comparison or a "how to choose" article instead.
 
 ### Required sections
 
@@ -362,6 +370,8 @@ Every draft must pass these gates before it is presented to the owner.
 - [ ] 1–3 persuasion principles selected from the shared `persuasion-principles.md`,
       appropriate to the chosen audience / goal / stage combination
 - [ ] No manufactured scarcity, fabricated proof, or authority-as-name-dropping
+- [ ] The own contribution carries the thesis and appears in the opening and at least one body section, or the output reports `none (owner's choice)`. Citing other people's sources doesn't count
+- [ ] Every figure, date, name, quote, study or legal statement comes from the briefing, the context, the owner or a source cited in the text, or carries a `[check: …]` marker
 - [ ] At least one form of E-E-A-T signal is present (named author, original data,
       first-hand experience, named sources)
 - [ ] Loss-aversion framing used at most once if present; no sustained catastrophizing

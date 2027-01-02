@@ -14,6 +14,7 @@ Write the brief as Step 7 describes, with these values:
 
 - **Draft:** the fixture text, pasted into the prompt. Don't pass its path, and don't mention what is planted in it.
 - **Audience line:** B2B · Goal: lead generation · Stage: TOFU · Expertise: familiar, confirmed by the user. Output language: English.
+- **Own contribution:** the test with 12 support agents and 31 percent fewer corrections, source: owner, this session.
 - **Format label:** guide, marked as an excerpt, so that length and missing sections are not reported.
 - **Files:** absolute paths to `plugins/cc-content/skills/gated-long-form-content/format-guidelines.md`, `plugins/cc-content/skills/_shared/readability-patterns.md`, `plugins/cc-content/skills/_shared/ai-tells.md`, and a brand-voice file that does not exist, such as `context/brand-voice.md` in the repo root.
 - **Gates:** only those that can be judged on an excerpt: claims paired with data and example, evidence-led tone, brand-voice tone, readability, single CTA.

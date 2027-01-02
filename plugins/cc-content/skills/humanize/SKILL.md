@@ -84,7 +84,7 @@ Resolve the draft to humanize, in this order:
 
 ## Step 3: Detect AI markers (Pass 1)
 
-Scan only the text itself. Settings at the top of a file and HTML comments that are not from this skill hold no markers, because Step 4 leaves them unchanged.
+Scan only the text itself. Settings at the top of a file and HTML comments that are not from this skill hold no markers, because Step 4 leaves them unchanged. Markers such as `[check: …]` and `[TODO: …]` are open tasks for the owner: never count, reword or remove them in any step, and keep each one directly after its claim. If the draft has any, say below the output block that they must be resolved before publishing.
 
 **Catalog markers.** Scan the draft against `../_shared/ai-tells.md` and count each catalog entry as its own marker type (vocabulary rows together as one), by that file's "How to use this catalog" rules:
 
