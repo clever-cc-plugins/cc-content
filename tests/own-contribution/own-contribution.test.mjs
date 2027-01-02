@@ -63,3 +63,13 @@ test("content-refresh judges the page before its sections", () => {
   assert.match(step5, /not `interchangeable`/);
   assert.match(text, /^Page verdict: /m);
 });
+
+test("findings from the first dry runs stay fixed", () => {
+  const shared = read("_shared/own-contribution.md");
+  assert.doesNotMatch(shared, /would repeat what others/); // unproven without a comparison
+  assert.match(shared, /interpretation .*proposal/);
+  const refresh = read("content-refresh/SKILL.md");
+  assert.match(refresh, /cover every content section/);
+  assert.match(refresh, /leave out the part about the top results/);
+  assert.match(read("gated-long-form-content/SKILL.md"), /only in the form the owner approved for publishing/);
+});

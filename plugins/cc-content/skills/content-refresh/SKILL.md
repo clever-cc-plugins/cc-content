@@ -79,11 +79,11 @@ If the comparison shows that most results serve a different intent than the page
 
 **Page verdict.** For a blog article, first judge the page as a whole, with a one-line reason. `../_shared/own-contribution.md` → What counts is the yardstick:
 
-- `distinct` — at least one passage holds something that counts as an own contribution.
-- `interchangeable` — no passage does, and the compared results cover the page's sections.
-- `not checked` — the comparison in Step 4 was skipped, or the page is a landing page. Name the reason and go on to the sections.
+- `distinct` — at least one passage holds something that counts as an own contribution. A quoted source or a general claim is not one.
+- `interchangeable` — no passage does, and the compared results together cover every content section of the page (introduction, conclusion and call to action don't count).
+- `not checked` — the comparison in Step 4 was skipped, or the page is a landing page. Name the reason, add for a blog article whether you see an own contribution on it, and go on to the sections.
 
-If no passage holds an own contribution but the results leave some of the page's sections uncovered, the verdict is `distinct`; name those sections as the reason.
+If no passage holds an own contribution but the results leave at least one content section uncovered, the verdict is `distinct`; name those sections as the reason.
 
 For an `interchangeable` page, updating facts won't make it stand out. Say so, show its clicks and position if the opportunities list has them, and ask which way to go:
 
@@ -104,7 +104,7 @@ The owner decides. Options 2 and 3 end this skill: change no other page and set 
 
 Also check: the title tag, H1 and meta description (only change them for a reason, see Step 6), internal links to pages that no longer exist, and the call to action against the page's goal. If the CTA changes, it changes in every instance of the CTA on the page: each section holding one becomes `update` (CTA only), so the page never shows two competing CTAs. For a landing page, audit the form and consent wording against the privacy and consent rules in `../landing-page/format-guidelines.md`: flag each problem in the audit (e.g. a pre-ticked or bundled marketing consent) and ask the owner for the legal wording; never write consent text yourself.
 
-Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why, and stop: no rewrite and no date change.
+Show the audit as a table (section · verdict · reason · source) and get a yes before rewriting. The owner may change verdicts. If the page is not `interchangeable`, every section is `keep` and nothing else needs a change, say "Nothing to refresh: the page is accurate and covers what the top results cover", list why (if the comparison was skipped, leave out the part about the top results), and stop: no rewrite and no date change.
 
 ## Step 6: Rewrite
 

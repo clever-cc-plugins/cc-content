@@ -71,7 +71,7 @@ Collected in Step 4, after the topic. Step 7 builds on it, and the gating recomm
 For blog articles, after the SERP comparison and before the section audit, the page as a whole gets one verdict with a reason:
 
 - `distinct`: at least one passage holds something from the "what counts" list.
-- `interchangeable`: none does, and the compared results cover the page's sections.
+- `interchangeable`: none does, and the compared results together cover every content section. If a section stays uncovered, the page is `distinct`, and the reason names that section.
 
 When the comparison was skipped, or for landing pages, there is no page verdict, and the output says `not checked` with the reason.
 
