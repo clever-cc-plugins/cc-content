@@ -37,6 +37,17 @@ If the owner wants to continue anyway, continue. Don't warn again, and report it
 - Use only what the owner said or the context holds. Never invent, inflate or round up a case, a figure or a quote. A missing detail is written as `[check: what to verify]`.
 - If the thesis needs an interpretation that the owner didn't give (why the figure looks the way it does, what follows from it), show it to them as your proposal and get a yes before drafting. Keep what the data shows apart from what it might mean.
 
+## Facts from elsewhere
+
+The rest of the text needs facts that aren't the owner's. They may come from the briefing, a context file, the owner, or a source read in this session and cited in the text.
+
+- Undisputed basics of the field may be written from general knowledge, as long as they hold no figure, date, name, quote, study or legal statement, and say nothing about the owner, a competitor or a product.
+- Anything of that kind that is written from general knowledge, however sure it seems, gets a marker right after the claim: `[check: what to verify]`. Prefer leaving it out when the text works without it, and never let it carry the thesis.
+- Don't name a study or source you haven't read in this session. Write `[check: source for …]` instead.
+- If the topic itself rests on such facts (a law, a standard, prices, a market), ask once before drafting for a source; if the skill may open web pages, offer to read the primary source. Without one, draft with markers and say in one line that the piece can't be published before they are resolved.
+- These markers aren't AI tells: the readability pass leaves them in place, and the word count leaves them out.
+- The calling skill lists every marker under `Open checks:` in its output.
+
 ## With a SERP comparison
 
 If a comparison from `serp-comparison.md` ran, check the contribution against its coverage summary. If a result already covers it, name the result and ask once for a sharper version. Say "none of the compared results covers this", never "nobody covers this". Without a comparison, make no claim about what others cover.

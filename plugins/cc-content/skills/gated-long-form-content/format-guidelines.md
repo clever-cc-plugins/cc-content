@@ -276,6 +276,7 @@ The own contribution (`../_shared/own-contribution.md`) is the evidence for ques
 - [ ] Every major claim is paired with both a data point and an illustrative
       case/example where the source material supports it
 - [ ] The own contribution carries the core argument and appears in the executive summary and at least one body section, or the output reports `none (owner's choice)` and recommends publishing ungated
+- [ ] Every figure, date, name, quote, study or legal statement comes from the briefing, the context, the owner or a source cited in the text, or carries a `[check: …]` marker
 - [ ] Visuals used only where they clarify a specific point, not decoratively
 - [ ] Gating decision explicitly justified (real problem + genuinely hard to find
       elsewhere) — not applied reflexively

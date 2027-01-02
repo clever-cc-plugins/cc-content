@@ -136,6 +136,7 @@ Produce a complete whitepaper/guide/ebook that:
 - Builds the core argument on the own contribution from Step 4, per
   `../_shared/own-contribution.md` → Using it; if the owner continued without one,
   adds no invented case, figure or opinion in its place
+- Marks facts that no one has confirmed, per `../_shared/own-contribution.md` → Facts from elsewhere
 - Applies the confirmed B2B/B2C variant from Layer 2, including the confirmed
   sub-variation (e.g., SMB vs. enterprise) where relevant
 - Applies the confirmed content-goal and funnel-stage variant from Layer 3
@@ -165,8 +166,8 @@ Then have the draft checked by a **fresh agent**. You know what you meant to wri
 - `run_in_background: false`
 - `description`: `"Review <format label> draft"`
 - `prompt`: a **self-contained** brief (the agent has no access to this conversation) containing:
-  1. The complete draft, verbatim, including `[TODO: ...]` placeholders, the gating recommendation, and the form-field count (if gating is recommended). State that placeholders are intentional and not findings.
-  2. The format label, the draft's word count, the output language, the audience line from Step 3, and the own contribution from Step 4 with its source, only in the form the owner approved for publishing (or that the owner chose to continue without one), all marked as confirmed by the user.
+  1. The complete draft, verbatim, including `[TODO: ...]` and `[check: …]` placeholders, the gating recommendation, and the form-field count (if gating is recommended). State that placeholders are intentional and not findings.
+  2. The format label, the draft's word count, the output language, the audience line from Step 3, and the own contribution from Step 4 with its source, only in the form the owner approved for publishing (or that the owner chose to continue without one), all marked as confirmed by the user; and every other fact in the draft that the owner supplied in this session and that may be published, marked as supplied by the owner.
   3. File paths for the agent to `Read` itself: `format-guidelines.md` from this skill's folder, `../_shared/readability-patterns.md`, `../_shared/ai-tells.md`, every context file loaded in Step 1, and the campaign briefing from Step 2 if there is one. Resolve `${CLAUDE_SKILL_DIR}` first (e.g. run `echo "$CLAUDE_SKILL_DIR"`) and pass absolute paths; the agent can't expand it.
   4. The read-scope constraint: read **only** the files listed.
   5. The task: check the draft against every gate of the "Quality Checklist" in `format-guidelines.md`, using the sections that match the confirmed audience line. For the readability gate, check the text itself for the patterns instead of whether a pass was run.
@@ -178,7 +179,7 @@ If the agent type isn't available, or the dispatch fails or returns nothing usab
 
 If the agent names a file it could not read, check the gates it left open yourself and add this line below the draft: `Note: independent review incomplete, could not read <file>; the writer checked <gates>.`
 
-Fix every finding in the draft with the smallest change that resolves it, then re-check the affected gates yourself; don't dispatch a second review. Never invent a fact, number, or case to close a finding. If a finding can't be fixed (e.g. missing context) or you disagree with it because it contradicts the loaded context or the user's input, keep the passage and list the finding with a one-line reason under `Open review findings:` below the draft rather than hiding it.
+Fix every finding in the draft with the smallest change that resolves it, then re-check the affected gates yourself; don't dispatch a second review. Never invent a fact, number, or case to close a finding; a new fact follows Facts from elsewhere as well. If a finding can't be fixed (e.g. missing context) or you disagree with it because it contradicts the loaded context or the user's input, keep the passage and list the finding with a one-line reason under `Open review findings:` below the draft rather than hiding it.
 
 Present the output in a clearly delimited block showing the content and its word
 count:
@@ -191,6 +192,7 @@ count:
 ─────────────────────────────────────────────
 Word count: <N>
 Own contribution: <one line> — <source>   (or: none (owner's choice))
+Open checks: <every [check: …] in the text, or "none">
 Open review findings: <finding and reason, one per line — omit if none>
 Note: <only if the independent review did not run or was incomplete — omit otherwise>
 ```
@@ -207,4 +209,4 @@ This step has two phases:
 **Explicit feedback.** Ask whether the output met expectations.
 
 - If the user provides a correction or states a standing preference, record it per the protocol's **Writing** section, with source `corrected` for a correction and `stated` for a preference.
-- Then follow the protocol's **Confirming** section. Then deliver a closing line: "✓ Draft ready. Move it into your design template for layout, then route it through legal/compliance review (if applicable) before publishing behind the gate." If the recommendation is to publish ungated, end that closing line with "before publishing." instead. If `/cc-visuals:text-graphics` is in your list of available skills, add one line in the user's language: "Save the draft as a file, and `/cc-visuals:text-graphics` can draw graphics for it in your project's design." Then exit.
+- Then follow the protocol's **Confirming** section. Then deliver a closing line: "✓ Draft ready. Move it into your design template for layout, then route it through legal/compliance review (if applicable) before publishing behind the gate." If the recommendation is to publish ungated, end that closing line with "before publishing." instead. If there are open checks, add "and resolve the open checks first". If `/cc-visuals:text-graphics` is in your list of available skills, add one line in the user's language: "Save the draft as a file, and `/cc-visuals:text-graphics` can draw graphics for it in your project's design." Then exit.

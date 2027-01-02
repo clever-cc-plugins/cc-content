@@ -90,6 +90,30 @@ test("findings from the branch review stay fixed", () => {
   assert.match(read("gated-long-form-content/format-guidelines.md"), /- \[ \] If gating is recommended: form-field count/);
 });
 
+test("facts without a source in the session are marked for checking", () => {
+  const shared = read("_shared/own-contribution.md");
+  assert.match(shared, /^## Facts from elsewhere$/m);
+  assert.match(shared, /written from general knowledge/);
+  for (const skill of ["blog-article", "gated-long-form-content"]) {
+    const text = read(`${skill}/SKILL.md`);
+    assert.match(text, /→ Facts from elsewhere/);
+    assert.match(text, /^Open checks: /m);
+    assert.match(read(`${skill}/format-guidelines.md`), /- \[ \] .*`\[check: …\]`/);
+  }
+  assert.match(read("gated-long-form-content/SKILL.md"), /including `\[TODO: \.\.\.\]` and `\[check: …\]` placeholders/);
+  assert.match(read("content-refresh/SKILL.md"), /→ Facts from elsewhere/);
+});
+
+test("open checks reach the owner and the reviewer knows the owner's facts", () => {
+  const shared = read("_shared/own-contribution.md");
+  assert.match(shared, /rests on such facts/);
+  assert.match(shared, /aren't AI tells/);
+  assert.match(read("blog-article/SKILL.md"), /The article is ready\..*resolve the open checks/);
+  const gated = read("gated-long-form-content/SKILL.md");
+  assert.match(gated, /Draft ready\..*resolve the open checks/);
+  assert.match(gated, /every other fact in the draft that the owner supplied/);
+});
+
 test("every shared file the three skills load exists", () => {
   for (const skill of ["blog-article", "gated-long-form-content", "content-refresh"])
     for (const [, file] of read(`${skill}/SKILL.md`).matchAll(/\.\.\/\\?_shared\/([\w-]+\.md)/g))

@@ -9,7 +9,7 @@ argument-hint: "[URL, file path, or pasted page text]"
 @../\_shared/serp-comparison.md **Read when:** running the comparison in Step 4
 @../\_shared/keyword-targets.md **Read when:** finding the page's keyword target in Step 3
 @../\_shared/readability-patterns.md **Read when:** running the readability pass in Step 6
-@../\_shared/own-contribution.md **Read when:** judging a blog article as a whole in Step 5
+@../\_shared/own-contribution.md **Read when:** judging a blog article as a whole in Step 5, and before writing new passages in Step 6
 
 # Content Refresh Skill
 
@@ -113,6 +113,7 @@ Rewrite only the sections marked `update`, `expand` or `new section`, and remove
 - Follow the format guidelines of the page type: `../blog-article/format-guidelines.md` or `../landing-page/format-guidelines.md`, plus any format-specific rules from context.
 - Write in the brand voice from Step 1, in the page's language.
 - Use the comparison for what to cover, never for wording: don't copy text, structure or unique claims from results.
+- New or expanded passages may explain undisputed basics from general knowledge, per `../_shared/own-contribution.md` → Facts from elsewhere; everything specific needs a source or a marker.
 - A fact that needs a current figure or date the context doesn't hold is written as `[check: what to verify]`, never invented. A figure seen in a result is used only when that result names its primary source (a study, an official statistic); then cite the primary source in the page text. A result's own data (its survey, its customer numbers) is never used.
 - Run the readability pass from `../_shared/readability-patterns.md` on the rewritten parts only.
 - **Title tag, H1 and meta description:** change them only when the audit gives a reason (an outdated year, a mismatch with the searchers' intent, a CTR gap from the opportunities list). Keep the primary keyword per `../_shared/keyword-targets.md` → Placement. An approved title/meta suggestion from the opportunities list is used as is.
@@ -124,7 +125,7 @@ Check before showing:
 
 - No `keep` section was reworded.
 - Every change has a reason and a source in the change table.
-- No claim lacks support from the page, the loaded context, what the owner said in this session, or a primary source cited in the page text.
+- No claim lacks support from the page, the loaded context, what the owner said in this session, or a primary source cited in the page text, unless it is an undisputed basic or carries a `[check: …]` marker.
 - When a keyword target applies, the primary keyword is in the title tag and the H1. Landing pages follow `landing-page`'s message-match rule: when the H1 matches an ad, the keyword may sit in the subheadline and the title tag instead, and an ad-matched H1 is not rewritten for the keyword.
 - No date was changed without a substance change.
 - No wording was copied from a result.

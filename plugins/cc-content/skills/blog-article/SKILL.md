@@ -210,6 +210,7 @@ Produce a complete blog article that:
 - Includes a **meta description** (~150–160 chars) drafted alongside the post
 - When a keyword target applies, follows `../_shared/keyword-targets.md` → Placement and Reporting (title tag, H1, first 100 words, meta description, alt text; source and placements reported at the end)
 - Builds the thesis on the **own contribution** from Step 4, per `../_shared/own-contribution.md` → Using it; if the owner continued without one, adds no invented case, figure or opinion in its place
+- Marks facts that no one has confirmed, per `../_shared/own-contribution.md` → Facts from elsewhere
 - Opens the body with a **hook** that uses one of the four mechanisms
   (curiosity gap, problem-agitation, surprise, specificity) and earns the
   scroll past the fold within 10–20 seconds
@@ -268,6 +269,7 @@ Configuration applied: <audience> · <goal> · <stage> · <expertise>
 Framework: <framework name>
 Persuasion principles: <list>
 Own contribution: <one line> — <source>   (or: none (owner's choice))
+Open checks: <every [check: …] in the text, or "none">
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 SERP comparison: <source, retrieval date>   (only when the brief step ran)
@@ -290,4 +292,4 @@ If the output is degraded (brand voice or organization context missing), prepend
 > for future articles, share them here — or press Enter to finish."
 
 - If the user provides a correction or states a standing preference, record it per the protocol's **Writing** section, with source `corrected` for a correction and `stated` for a preference.
-- Then follow the protocol's **Confirming** section. Then say "The article is ready. Paste it into your CMS — remember to source the images flagged in the placeholders and wire up the suggested internal links before publishing." If `/cc-visuals:text-graphics` is in your list of available skills, add one line in the user's language: "Save the article as a file, and `/cc-visuals:text-graphics` can draw graphics for it in your project's design." Then exit.
+- Then follow the protocol's **Confirming** section. Then say "The article is ready. Paste it into your CMS — remember to source the images flagged in the placeholders and wire up the suggested internal links before publishing." If there are open checks, add "and resolve the open checks first". If `/cc-visuals:text-graphics` is in your list of available skills, add one line in the user's language: "Save the article as a file, and `/cc-visuals:text-graphics` can draw graphics for it in your project's design." Then exit.

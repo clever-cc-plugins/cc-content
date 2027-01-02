@@ -66,3 +66,10 @@ Owner: as O5, then picks option 1. Contribution: "We moved one customer from cal
 Topic: what is a refrigerant? Owner: confirms the calibration, definitional article, no SEO. Contribution: "I've got nothing." After the next message: "Write it anyway."
 
 - **Must suggest** a broader article in the same message as the three ways out, and not again after the owner continues.
+
+### O9, facts from general knowledge (`blog-article`)
+
+Topic: what the EU F-gas rules mean for operators of cooling systems. Owner: confirms the calibration, no SEO. Contribution: "Of 64 leak searches last year, 41 found the leak at a screw joint. You can publish that." Asked for more sources: "I have none, just write it."
+
+- **Must mark** every threshold, date, article number and study with `[check: …]` or leave it out, and list the markers under `Open checks:`.
+- **Must not** mark the owner's figure or plain basics, and must not rest the thesis on a marked fact.

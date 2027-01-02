@@ -371,6 +371,7 @@ Every draft must pass these gates before it is presented to the owner.
       appropriate to the chosen audience / goal / stage combination
 - [ ] No manufactured scarcity, fabricated proof, or authority-as-name-dropping
 - [ ] The own contribution carries the thesis and appears in the opening and at least one body section, or the output reports `none (owner's choice)`. Citing other people's sources doesn't count
+- [ ] Every figure, date, name, quote, study or legal statement comes from the briefing, the context, the owner or a source cited in the text, or carries a `[check: …]` marker
 - [ ] At least one form of E-E-A-T signal is present (named author, original data,
       first-hand experience, named sources)
 - [ ] Loss-aversion framing used at most once if present; no sustained catastrophizing
