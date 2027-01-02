@@ -67,9 +67,23 @@ test("gaps found in the dry runs stay closed", () => {
   const text = read("_shared/page-questions.md");
   assert.match(text, /`changed` counts as approved/);
   assert.match(text, /assigned to another page/);
-  assert.match(text, /keyword may not fit this page/);
   assert.match(text, /Ask the owner once/);
   assert.match(read("landing-page/SKILL.md"), /ask for the page's URL/);
   assert.match(read("content-refresh/SKILL.md"), /held back/);
   assert.match(read("press-release/SKILL.md"), /until it is supplied/);
+});
+
+test("the reader's question wins in the text, and the skill can propose questions", () => {
+  const text = read("_shared/page-questions.md");
+  assert.match(text, /reader's question wins in the text/);
+  assert.match(text, /up to five/);
+  assert.match(text, /Undisputed basics.*own-contribution\.md/);
+  assert.match(read("blog-article/SKILL.md"), /ask for the page's URL/);
+  for (const s of ["blog-article", "landing-page", "content-refresh"])
+    assert.match(
+      read(`${s}/SKILL.md`),
+      /page-questions\.md` → [^.]*Reporting/,
+      s,
+    );
+  assert.match(read("press-release/SKILL.md"), /not ready to send/);
 });

@@ -4,7 +4,7 @@ _Last updated: 2027-01-02_
 
 Shared reference for content skills that write or update web pages (`blog-article`, `landing-page`, `content-refresh`). It covers how to find the questions a page should answer, and how to answer them so that people, search engines and AI answers can use the passage. Nobody can promise that an AI answer names or cites the page; never say so to the owner.
 
-Page questions add to the keyword rules in `keyword-targets.md`; they never change them. The page keeps its one primary keyword. Without any questions, everything below is skipped and the skill works as before.
+Page questions add to the keyword rules in `keyword-targets.md`; they never change them. The page keeps its one primary keyword. If the owner wants no page questions, everything below is skipped.
 
 ## Finding the questions
 
@@ -15,14 +15,15 @@ Sources 1 and 2 add up. Use 3 and 4 only when they give nothing:
    If the owner names a question that the set has assigned to another page, say so and suggest a short answer with a link there.
 3. **Registered topic research** with a list of questions: take those that fit this page's topic, and call them a suggestion.
 4. **The SERP comparison,** if it ran: questions shown in the results. Call them a suggestion too, and show them together with the coverage summary.
+5. **Your own proposal,** if nothing else gives questions: up to five the page's readers are likely to ask, in the page's language, marked as your proposal. Use only those the owner confirms; no answer counts as none.
 
 Then:
 
 - Leave out rows with `decision` = `dropped`.
 - Use rows with `proposed` or an empty `decision`, and say that they aren't approved yet. `changed` counts as approved.
 - For a page without a URL so far, offer matching rows without a `target_url` as a suggestion.
-- If nothing turns up, don't ask for questions and don't mention them.
-- Show the questions in the message that asks for topic and keyword, so the owner can strike some. Ask the owner once, in the same message, for answers that no loaded source has.
+- Don't mention a missing question set or another plugin.
+- Show the questions, your own proposal included, in the message that asks for topic and keyword, so the owner can strike some. Ask the owner once, in the same message, for answers that no loaded source has.
 
 ## Using them
 
@@ -31,7 +32,7 @@ Then:
 - **Headings say what the section answers,** in the reader's words. They may be questions, but don't have to be.
 - **Facts as text:** price or how it is formed, place, availability, target group, dates. Not only in an image, a video or a tab that loads on a click.
 - **Branded questions** (`kind` = `branded`) ask for facts about the organization. Answer them only where this page is the right place for the fact.
-- **When a question and the keyword pull in different directions,** the keyword and its intent decide what the page is about. Name the questions that don't fit, and suggest another page for them. If most of them don't fit, say before drafting that the keyword may not fit this page, and let the owner decide.
+- **When a question and the keyword pull in different directions,** the reader's question wins in the text, and the keyword stays in the title tag and the H1. If most questions don't fit the keyword, say before drafting that the keyword may be the wrong one for this page, and let the owner decide.
 
 ## Limits
 
@@ -39,7 +40,7 @@ Then:
 - No FAQ block, summary box or special markup just for AI systems. An FAQ is fine where readers really have several short questions.
 - No stretching: a short page answers only the questions that help its reader decide, and the report names the others.
 - No repeating the question's wording for its own sake, and no extra page per question.
-- **Never invent an answer.** If neither the context nor the owner nor a citable source has it, the question stays open.
+- **Never invent an answer.** Facts about the organization, prices, figures and dates come from the context, the owner or a citable source; if none has them, the question stays open. Undisputed basics of the field are fine, as in `own-contribution.md` → Facts from elsewhere.
 
 ## Reporting
 
@@ -49,4 +50,4 @@ At the end of the output, add one line when there were questions:
 
 "Open" means nobody has the answer yet; "left out" means the question doesn't fit this page or its length.
 
-Add "not approved yet" when rows were only `proposed`, and "suggested" for questions from sources 3 and 4.
+Name the questions that are "not approved yet" (rows with `proposed`).

@@ -117,7 +117,7 @@ webinar, a demo, or a direct purchase?" and wait.
 
 If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, and Precedence and collision check once the topic is known (no cluster fallback for landing pages).
 
-Collect the page's questions per `../_shared/page-questions.md` → Finding the questions, and show them in the same message as the keyword target, if there is one. If a question set is registered and the page's address isn't known, ask for the page's URL in that message. Without any questions, skip this silently.
+Collect the page's questions per `../_shared/page-questions.md` → Finding the questions, and show them in the same message as the keyword target, if there is one. If a question set is registered and the page's address isn't known, ask for the page's URL in that message.
 
 ## Step 5: Select storytelling framework
 

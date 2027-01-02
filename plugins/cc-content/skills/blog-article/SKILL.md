@@ -159,7 +159,7 @@ materially shape the draft:
   table): definitional · how-to · listicle · comparison · pillar / ultimate
   guide · POV / thought leadership · news / trend · newsletter version.
 - **SEO target keyword and search intent.** If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` → Choosing the row, Special rows, Precedence and collision check, and Cluster fallback, whether or not SEO was named as a goal. A confirmed target fills both inputs (intent from the row's `intent` or the cluster; if that says `not checked` or is missing, infer the intent and confirm it) and makes SEO a goal; don't ask for them again. Otherwise, if SEO is a goal, ask for the target keyword and search intent. Without them, do not invent a target keyword — flag SEO as "not applied" in the final output instead.
-- **Page questions.** Collect the questions this article should answer per `../_shared/page-questions.md` → Finding the questions, in the same message as the keyword. Without any, skip this silently.
+- **Page questions.** Collect the questions this article should answer per `../_shared/page-questions.md` → Finding the questions, in the same message as the keyword. If a question set is registered and neither the owner nor the keyword map row gives the page's address, ask for the page's URL there too.
 - **Required mandatory elements** specific to this project — for example:
   - A specific word count constraint that overrides the working range
   - Mandatory section headers (e.g., "TL;DR", "Key Takeaways", "FAQ")
@@ -212,7 +212,7 @@ Produce a complete blog article that:
   is a goal) includes the target keyword
 - Includes a **meta description** (~150–160 chars) drafted alongside the post
 - When a keyword target applies, follows `../_shared/keyword-targets.md` → Placement and Reporting (title tag, H1, first 100 words, meta description, alt text; source and placements reported at the end)
-- Answers the page questions from Step 4 per `../_shared/page-questions.md` → Using them and Limits; open ones are reported, not filled
+- Answers the page questions from Step 4 per `../_shared/page-questions.md` → Using them, Limits and Reporting; open ones are reported, not filled
 - Builds the thesis on the **own contribution** from Step 4, per `../_shared/own-contribution.md` → Using it; if the owner continued without one, adds no invented case, figure or opinion in its place
 - Marks facts that no one has confirmed, per `../_shared/own-contribution.md` → Facts from elsewhere
 - Opens the body with a **hook** that uses one of the four mechanisms
