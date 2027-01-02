@@ -62,3 +62,14 @@ test("press release aims at coverage, not at signals", () => {
   assert.match(text, /coverage is the goal/);
   assert.match(read("press-release/SKILL.md"), /offsite plan/i);
 });
+
+test("gaps found in the dry runs stay closed", () => {
+  const text = read("_shared/page-questions.md");
+  assert.match(text, /`changed` counts as approved/);
+  assert.match(text, /assigned to another page/);
+  assert.match(text, /keyword may not fit this page/);
+  assert.match(text, /Ask the owner once/);
+  assert.match(read("landing-page/SKILL.md"), /ask for the page's URL/);
+  assert.match(read("content-refresh/SKILL.md"), /held back/);
+  assert.match(read("press-release/SKILL.md"), /until it is supplied/);
+});

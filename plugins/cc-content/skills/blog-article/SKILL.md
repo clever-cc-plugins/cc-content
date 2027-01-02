@@ -277,7 +277,7 @@ Open checks: <every [check: …] in the text, or "none">
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 SERP comparison: <source, retrieval date>   (only when the brief step ran)
-Page questions: <answered n of m; which are open and why>   (only when there were questions)
+Page questions: <answered n of m; which are open or left out, and why>   (only when there were questions)
 ─────────────────────────────────────────────
 ```
 

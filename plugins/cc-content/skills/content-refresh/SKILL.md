@@ -67,7 +67,7 @@ If a keyword target was loaded in Step 1, apply `../_shared/keyword-targets.md` 
 
 If no map row applies, ask once for the target keyword, offering the page's H1 topic as a suggestion. Without a keyword, or for a `none` row, skip Step 4, leave the title tag, H1 and meta description as they are, and say so. In Step 5, allow only `keep`, `update` and `cut`, plus `expand` and `new section` for page questions.
 
-**Page questions.** Collect the questions for this page per `../_shared/page-questions.md` → Finding the questions (source 4 only after Step 4 ran), and show them with the keyword question or the audit, whichever comes first. For a `none` row, use only questions the owner names and rows marked `approved` or `changed`: the page isn't meant to rank, so a mere suggestion adds no content to it. Without any questions, skip this silently.
+**Page questions.** Collect the questions for this page per `../_shared/page-questions.md` → Finding the questions (source 4 only after Step 4 ran), and show them with the keyword question or the audit, whichever comes first. For a `none` row, use only questions the owner names and rows marked `approved` or `changed`: the page isn't meant to rank, so a mere suggestion adds no content to it. Name the others in the report as held back until they're approved. Without any questions, skip this silently.
 
 If an **SEO opportunities** list is registered (for example the one cc-concept's `seo-opportunities` skill writes), read its row(s) for this URL: position, clicks, impressions, the finding type and any title/meta suggestion. They inform Steps 5 and 7.
 
@@ -157,7 +157,7 @@ Last-updated date: <suggested new date, or "leave as is">
 SERP comparison: <source, retrieval date>   (or: comparison was skipped — <reason>)
 Page verdict: <distinct | interchangeable before this refresh | not checked> — <reason>
 Own contribution: <one line> — <source>   (only for an interchangeable page; or: none (owner's choice))
-Page questions: <answered n of m; which are open and why>   (only when there were questions)
+Page questions: <answered n of m; which are open, left out or held back, and why>   (only when there were questions)
 Keyword target: <keyword> — <source>   (or: SEO: not applied)
 Placed in: <title tag, H1, first 100 words, meta description, alt text; omissions and why>
 ─────────────────────────────────────────────
